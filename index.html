@@ -1,1 +1,1092 @@
-xxx
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<div id="u3app">
+<style>/*<![CDATA[*/
+#u3app {
+  --u3-pri: #065f46;
+  --u3-pri-lt: #ecfdf5;
+  --u3-acc: #d97706;
+  --u3-bg: #f8fafc;
+  --u3-card: #ffffff;
+  --u3-ink: #1e293b;
+  --u3-mut: #64748b;
+  --u3-line: #cbd5e1;
+  --u3-err: #dc2626;
+  font-family: 'Sarabun', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--u3-ink);
+  background: var(--u3-bg);
+  border: 1px solid var(--u3-line);
+  border-radius: 16px;
+  max-width: 940px;
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+  line-height: 1.65;
+}
+#u3app *, #u3app *::before, #u3app *::after {
+  box-sizing: border-box;
+}
+#u3app .u3-hdr {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  background: var(--u3-card);
+  border: 1px solid var(--u3-line);
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+}
+#u3app .u3-meta {
+  font-size: 12.5px;
+  color: var(--u3-mut);
+  font-weight: 600;
+}
+#u3app .u3-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--u3-pri);
+  margin: 2px 0 0 0;
+}
+#u3app .u3-bgm {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--u3-pri-lt);
+  border: 1px solid #a7f3d0;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+#u3app .u3-bgm-btn {
+  background: var(--u3-pri);
+  color: #fff;
+  border: none;
+  border-radius: 14px;
+  padding: 5px 12px;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+#u3app .u3-bgm-btn.on {
+  background: var(--u3-acc);
+}
+#u3app .u3-vol {
+  width: 72px;
+  accent-color: var(--u3-pri);
+  cursor: pointer;
+}
+#u3app .u3-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+#u3app .u3-tab {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid var(--u3-line);
+  border-radius: 10px;
+  background: var(--u3-card);
+  color: var(--u3-ink);
+  font-family: inherit;
+  font-size: 14.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+#u3app .u3-tab.active {
+  background: var(--u3-pri);
+  color: #fff;
+  border-color: var(--u3-pri);
+}
+#u3app .u3-form {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr 1.2fr;
+  gap: 10px;
+  background: var(--u3-card);
+  border: 1px solid var(--u3-line);
+  border-radius: 12px;
+  padding: 12px 16px;
+  margin-bottom: 14px;
+}
+@media (max-width: 640px) {
+  #u3app .u3-form {
+    grid-template-columns: 1fr;
+  }
+}
+#u3app .u3-fld label {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--u3-pri);
+  margin-bottom: 4px;
+}
+#u3app .u3-inp {
+  width: 100%;
+  padding: 8px 11px;
+  border: 1px solid var(--u3-line);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  background: #fff;
+}
+#u3app .u3-inp:disabled {
+  background: #e2e8f0;
+  color: #475569;
+}
+#u3app .u3-prog {
+  background: var(--u3-card);
+  border: 1px solid var(--u3-line);
+  border-radius: 12px;
+  padding: 10px 16px;
+  margin-bottom: 14px;
+}
+#u3app .u3-prog-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+#u3app .u3-bar {
+  width: 100%;
+  height: 9px;
+  background: #e2e8f0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+#u3app .u3-fill {
+  height: 100%;
+  background: var(--u3-pri);
+  transition: width 0.25s;
+}
+#u3app .u3-card {
+  background: var(--u3-card);
+  border: 1px solid var(--u3-line);
+  border-radius: 14px;
+  padding: 20px;
+  min-height: 360px;
+  margin-bottom: 14px;
+}
+#u3app .u3-bdg {
+  display: inline-block;
+  background: var(--u3-pri-lt);
+  color: var(--u3-pri);
+  border: 1px solid #a7f3d0;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 10px;
+  border-radius: 12px;
+  margin-bottom: 8px;
+}
+#u3app .u3-pttl {
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--u3-pri);
+  margin: 0 0 12px 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e2e8f0;
+}
+#u3app .u3-box {
+  background: #f8fafc;
+  border-left: 4px solid var(--u3-pri);
+  padding: 12px 15px;
+  border-radius: 0 8px 8px 0;
+  margin-bottom: 12px;
+}
+#u3app .u3-warn {
+  background: #fef2f2;
+  border-left: 4px solid var(--u3-err);
+  padding: 11px 15px;
+  border-radius: 0 8px 8px 0;
+  margin-bottom: 9px;
+}
+#u3app .u3-tts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  background: #f1f5f9;
+  padding: 8px 12px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  font-size: 13px;
+}
+#u3app .u3-sbtn {
+  background: var(--u3-pri);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+#u3app .u3-sbtn.stp {
+  background: var(--u3-err);
+}
+#u3app .u3-tbl {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  margin-top: 8px;
+}
+#u3app .u3-tbl th, #u3app .u3-tbl td {
+  border: 1px solid var(--u3-line);
+  padding: 8px 10px;
+  text-align: left;
+}
+#u3app .u3-tbl th {
+  background: var(--u3-pri-lt);
+  color: var(--u3-pri);
+  font-weight: 700;
+}
+#u3app .u3-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+#u3app .u3-btn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+#u3app .u3-btn-p {
+  background: var(--u3-pri);
+  color: #fff;
+}
+#u3app .u3-btn-s {
+  background: #e2e8f0;
+  color: var(--u3-ink);
+}
+#u3app .u3-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+#u3app .u3-av-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #ecfdf5 0%, #eff6ff 100%);
+  border: 1px solid #a7f3d0;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 14px;
+  text-align: center;
+}
+#u3app .u3-av-icon {
+  font-size: 40px;
+  margin-bottom: 6px;
+}
+#u3app .u3-opt {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 11px 14px;
+  margin-bottom: 8px;
+  border: 2px solid var(--u3-line);
+  border-radius: 10px;
+  background: #fff;
+  font-family: inherit;
+  font-size: 14.5px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+#u3app .u3-opt:hover {
+  border-color: var(--u3-pri);
+  background: var(--u3-pri-lt);
+}
+#u3app .u3-opt.sel {
+  border-color: #2563eb;
+  background: #eff6ff;
+  font-weight: 700;
+}
+#u3app .u3-opt.ok {
+  border-color: #059669;
+  background: #d1fae5;
+  color: #065f46;
+  font-weight: 700;
+}
+#u3app .u3-opt.no {
+  border-color: var(--u3-err);
+  background: #fee2e2;
+  color: #991b1b;
+}
+#u3app .u3-fb {
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 13.5px;
+  margin-top: 8px;
+}
+#u3app .u3-dgrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+#u3app .u3-scard {
+  background: #f8fafc;
+  border: 1px solid var(--u3-line);
+  border-radius: 10px;
+  padding: 12px;
+  text-align: center;
+}
+#u3app .u3-snum {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--u3-pri);
+}
+/*]]>*/</style>
+
+  <div class="u3-hdr">
+    <div>
+      <div class="u3-meta">รายวิชา 11-034-104 การใช้ภาษามลายูในชีวิตประจำวัน · 3 หน่วยกิต</div>
+      <h1 class="u3-title">หน่วยที่ 3: การกล่าวทักทาย (Sapaan Pertemuan dalam Bahasa Melayu)</h1>
+    </div>
+    <div class="u3-bgm">
+      <button type="button" id="u3BgmBtn" class="u3-bgm-btn" onclick="u3ToggleBgm()">&#9654; เพลงคลอ</button>
+      <input type="range" id="u3BgmVol" class="u3-vol" min="0" max="1" step="0.05" value="0.3" onchange="u3SetBgmVol(this.value)" aria-label="ปรับระดับเสียงเพลงประกอบ"/>
+      <audio id="u3BgmAudio" loop="loop" preload="none">
+        <source src="https://streams.radio.co/sd1bcd1376/listen#.mp3" type="audio/mpeg"/>
+      </audio>
+    </div>
+  </div>
+
+  <div class="u3-tabs">
+    <button type="button" id="u3TabLearn" class="u3-tab active" onclick="u3SetMode('learn')">&#128214; เรียนด้วยตนเอง (20 หน้า)</button>
+    <button type="button" id="u3TabQuiz" class="u3-tab" onclick="u3SetMode('quiz')">&#128221; ทดสอบแบบโต้ตอบ (20 ข้อ)</button>
+  </div>
+
+  <div class="u3-form">
+    <div class="u3-fld">
+      <label for="u3Sid">รหัสนักศึกษา *</label>
+      <input type="text" id="u3Sid" class="u3-inp" placeholder="เช่น 69123456"/>
+    </div>
+    <div class="u3-fld">
+      <label for="u3Sname">ชื่อ - นามสกุล *</label>
+      <input type="text" id="u3Sname" class="u3-inp" placeholder="เช่น นายสมชาย ใจดี"/>
+    </div>
+    <div class="u3-fld">
+      <label for="u3Ttype">ประเภทการทดสอบ</label>
+      <select id="u3Ttype" class="u3-inp">
+        <option value="Pre-test">Pre-test (ก่อนเรียน)</option>
+        <option value="Practice">Practice (ฝึกฝน)</option>
+        <option value="Post-test">Post-test (หลังเรียน)</option>
+      </select>
+    </div>
+  </div>
+
+  <div id="u3LearnView">
+    <div class="u3-prog">
+      <div class="u3-prog-top">
+        <span id="u3Pind">หน้าที่ 1 / 20</span>
+        <span id="u3Ltime">&#9201; เวลาเรียน: 00:00</span>
+      </div>
+      <div class="u3-bar"><div id="u3Pfill" class="u3-fill" style="width:5%;"></div></div>
+    </div>
+    <div id="u3Pcard" class="u3-card"></div>
+    <div class="u3-nav">
+      <button type="button" id="u3Prev" class="u3-btn u3-btn-s" onclick="u3GoPage(-1)" disabled="disabled">&#9664; ย้อนกลับ</button>
+      <select id="u3Psel" class="u3-inp" style="max-width:290px;" onchange="u3JumpPage(this.value)" aria-label="เลือกหน้าบทเรียน"></select>
+      <button type="button" id="u3Next" class="u3-btn u3-btn-p" onclick="u3GoPage(1)">หน้าถัดไป &#9654;</button>
+    </div>
+  </div>
+
+  <div id="u3QuizView" style="display:none;">
+    <div id="u3QuizIntro" class="u3-card" style="text-align:center;">
+      <div class="u3-bdg">Interactive Assessment · Image/Audio/Visual-based Question</div>
+      <h2 class="u3-pttl">แบบทดสอบเชิงโต้ตอบ หน่วยที่ 3 การกล่าวทักทาย (20 ข้อ)</h2>
+      <p>กรุณากรอก <strong>รหัสนักศึกษา</strong>, <strong>ชื่อ-นามสกุล</strong> และเลือก <strong>ประเภทการทดสอบ</strong> ด้านบนก่อนเริ่มทำแบบทดสอบ</p>
+      <p style="font-size:13.5px; color:#475569;">หมายเหตุ: โหมด Pre-test จะไม่เฉลยรายข้อระหว่างทำ ส่วนโหมด Practice และ Post-test จะแสดงเฉลยพร้อมคำอธิบายและวิเคราะห์จุดแข็ง/จุดอ่อนรายสมรรถนะทันที</p>
+      <button type="button" class="u3-btn u3-btn-p" onclick="u3StartQuiz()">&#9654; เริ่มทำแบบทดสอบ (เริ่มจับเวลา)</button>
+    </div>
+
+    <div id="u3QuizRun" style="display:none;">
+      <div class="u3-prog">
+        <div class="u3-prog-top">
+          <span id="u3Qind">ข้อที่ 1 / 20</span>
+          <span id="u3AdaptBadge">ระดับ: มาตรฐาน</span>
+          <span id="u3Qtime">&#9201; 00:00</span>
+        </div>
+        <div class="u3-bar"><div id="u3Qfill" class="u3-fill" style="width:5%;"></div></div>
+      </div>
+      <div id="u3Qcard" class="u3-card"></div>
+      <div class="u3-nav">
+        <button type="button" id="u3Qprev" class="u3-btn u3-btn-s" onclick="u3NavQ(-1)" disabled="disabled">&#9664; ข้อก่อนหน้า</button>
+        <button type="button" id="u3Qnext" class="u3-btn u3-btn-p" onclick="u3NavQ(1)">ข้อถัดไป &#9654;</button>
+        <button type="button" id="u3Qsub" class="u3-btn u3-btn-p" style="display:none; background:#d97706;" onclick="u3SubmitQuiz()">&#9989; ส่งคำตอบและบันทึกคะแนน</button>
+      </div>
+    </div>
+
+    <div id="u3QuizDash" class="u3-card" style="display:none;">
+      <h2 class="u3-pttl">&#128202; แดชบอร์ดสรุปผลรายบุคคลและสมรรถนะการเรียนรู้</h2>
+      <div class="u3-dgrid">
+        <div class="u3-scard"><div>คะแนนที่ได้</div><div class="u3-snum" id="u3Dscore">-</div><small id="u3Dpct">0%</small></div>
+        <div class="u3-scard"><div>เวลาที่ใช้</div><div class="u3-snum" id="u3Dtime">0 วิ</div><small id="u3Ddev">Desktop</small></div>
+        <div class="u3-scard"><div>ครั้งที่ทำ</div><div class="u3-snum" id="u3Datt">1</div><small id="u3Dmode">Pre-test</small></div>
+      </div>
+      <div class="u3-box">
+        <strong>&#127919; การวิเคราะห์จุดแข็งและจุดอ่อนรายสมรรถนะ:</strong>
+        <ul id="u3Dcomp" style="margin:8px 0 0 0; padding-left:20px;"></ul>
+      </div>
+      <div id="u3Dsync" style="font-weight:700; color:#065f46; margin:10px 0;"></div>
+      <div id="u3Dreview"></div>
+      <div style="text-align:center; margin-top:14px;">
+        <button type="button" class="u3-btn u3-btn-s" onclick="u3ResetQuiz()">&#128260; กลับหน้าเริ่มต้นแบบทดสอบ</button>
+      </div>
+    </div>
+  </div>
+
+<script>/*<![CDATA[*/
+var U3_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzWBNLPn9xLHIc_yH5KxICZxE_OqO2h5YS_Ad_ToVE6s7zMOIB6xg3-qpmA736-sOWA/exec";
+var U3_LESSON = "\u0e2b\u0e19\u0e48\u0e27\u0e22\u0e17\u0e35\u0e48 3 \u0e01\u0e32\u0e23\u0e01\u0e25\u0e48\u0e32\u0e27\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22 (Sapaan Pertemuan)";
+
+var U3_MEDIA = {
+  m01: { icon: "\ud83c\udf05", label: "\u0e20\u0e32\u0e1e\u0e14\u0e27\u0e07\u0e2d\u0e32\u0e17\u0e34\u0e15\u0e22\u0e4c\u0e02\u0e36\u0e49\u0e19\u0e22\u0e32\u0e21\u0e40\u0e0a\u0e49\u0e32 (06.00 - 11.59 \u0e19.)", audio: "Selamat pagi." },
+  m02: { icon: "\u2600\ufe0f", label: "\u0e20\u0e32\u0e1e\u0e14\u0e27\u0e07\u0e2d\u0e32\u0e17\u0e34\u0e15\u0e22\u0e4c\u0e15\u0e23\u0e07\u0e28\u0e35\u0e23\u0e29\u0e30\u0e15\u0e2d\u0e19\u0e40\u0e17\u0e35\u0e48\u0e22\u0e07 (12.00 - 13.59 \u0e19.)", audio: "Selamat tengah hari." },
+  m03: { icon: "\ud83c\udf24\ufe0f", label: "\u0e20\u0e32\u0e1e\u0e41\u0e2a\u0e07\u0e41\u0e14\u0e14\u0e22\u0e32\u0e21\u0e1a\u0e48\u0e32\u0e22\u0e41\u0e25\u0e30\u0e40\u0e22\u0e47\u0e19 (14.00 - 18.59 \u0e19.)", audio: "Selamat petang." },
+  m04: { icon: "\ud83c\udf19", label: "\u0e20\u0e32\u0e1e\u0e14\u0e27\u0e07\u0e08\u0e31\u0e19\u0e17\u0e23\u0e4c\u0e41\u0e25\u0e30\u0e14\u0e27\u0e07\u0e14\u0e32\u0e27\u0e22\u0e32\u0e21\u0e04\u0e48\u0e33\u0e04\u0e37\u0e19 (19.00 \u0e19. \u0e40\u0e1b\u0e47\u0e19\u0e15\u0e49\u0e19\u0e44\u0e1b)", audio: "Selamat malam." },
+  m05: { icon: "\ud83e\udd1d", label: "\u0e20\u0e32\u0e1e\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e19\u0e16\u0e32\u0e21\u0e2a\u0e32\u0e23\u0e17\u0e38\u0e01\u0e02\u0e4c\u0e2a\u0e38\u0e02\u0e14\u0e34\u0e1a", audio: "Apa khabar?" },
+  m06: { icon: "\ud83d\ude0a", label: "\u0e20\u0e32\u0e1e\u0e01\u0e32\u0e23\u0e15\u0e2d\u0e1a\u0e23\u0e31\u0e1a\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e2a\u0e38\u0e20\u0e32\u0e1e\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e2a\u0e1a\u0e32\u0e22\u0e14\u0e35", audio: "Khabar baik, terima kasih." },
+  m07: { icon: "\ud83d\udd4c", label: "\u0e20\u0e32\u0e1e\u0e01\u0e32\u0e23\u0e43\u0e2b\u0e49\u0e2a\u0e25\u0e32\u0e21\u0e43\u0e19\u0e2a\u0e31\u0e07\u0e04\u0e21\u0e21\u0e38\u0e2a\u0e25\u0e34\u0e21", audio: "Assalamualaikum." },
+  m08: { icon: "\ud83c\udfe0", label: "\u0e20\u0e32\u0e1e\u0e40\u0e08\u0e49\u0e32\u0e1a\u0e49\u0e32\u0e19\u0e15\u0e49\u0e2d\u0e19\u0e23\u0e31\u0e1a\u0e41\u0e02\u0e01\u0e1c\u0e39\u0e49\u0e21\u0e32\u0e40\u0e22\u0e37\u0e2d\u0e19", audio: "Selamat datang ke rumah saya." },
+  m09: { icon: "\u2708\ufe0f", label: "\u0e20\u0e32\u0e1e\u0e01\u0e32\u0e23\u0e2d\u0e27\u0e22\u0e1e\u0e23\u0e1c\u0e39\u0e49\u0e17\u0e35\u0e48\u0e01\u0e33\u0e25\u0e31\u0e07\u0e08\u0e30\u0e40\u0e14\u0e34\u0e19\u0e17\u0e32\u0e07", audio: "Selamat jalan." },
+  m10: { icon: "\ud83d\udc4b", label: "\u0e20\u0e32\u0e1e\u0e01\u0e32\u0e23\u0e2d\u0e27\u0e22\u0e1e\u0e23\u0e1c\u0e39\u0e49\u0e17\u0e35\u0e48\u0e2d\u0e22\u0e39\u0e48\u0e40\u0e1a\u0e37\u0e49\u0e2d\u0e07\u0e2b\u0e25\u0e31\u0e07", audio: "Selamat tinggal." }
+};
+
+var U3_VOCAB = {
+  s1: [
+    ["hai", "\u0e2a\u0e27\u0e31\u0e2a\u0e14\u0e35 (\u0e40\u0e1b\u0e47\u0e19\u0e01\u0e31\u0e19\u0e40\u0e2d\u0e07)"], ["ya", "\u0e43\u0e0a\u0e48 / \u0e04\u0e23\u0e31\u0e1a / \u0e04\u0e48\u0e30"], ["baik", "\u0e14\u0e35 / \u0e2a\u0e1a\u0e32\u0e22\u0e14\u0e35"], ["pun", "\u0e40\u0e0a\u0e48\u0e19\u0e01\u0e31\u0e19"]
+  ],
+  s2: [
+    ["pagi", "\u0e40\u0e0a\u0e49\u0e32"], ["petang", "\u0e1a\u0e48\u0e32\u0e22/\u0e40\u0e22\u0e47\u0e19"], ["malam", "\u0e01\u0e25\u0e32\u0e07\u0e04\u0e37\u0e19"], ["khabar", "\u0e02\u0e48\u0e32\u0e27\u0e04\u0e23\u0e32\u0e27"],
+    ["salam", "\u0e04\u0e33\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22/\u0e2a\u0e31\u0e19\u0e15\u0e34"], ["jumpa", "\u0e1e\u0e1a\u0e1b\u0e30"], ["datang", "\u0e21\u0e32"], ["jalan", "\u0e40\u0e14\u0e34\u0e19\u0e17\u0e32\u0e07"],
+    ["tinggal", "\u0e2d\u0e22\u0e39\u0e48/\u0e25\u0e32\u0e01\u0e48\u0e2d\u0e19"], ["sihat", "\u0e2a\u0e38\u0e02\u0e20\u0e32\u0e1e\u0e14\u0e35"], ["lama", "\u0e19\u0e32\u0e19"], ["baru", "\u0e43\u0e2b\u0e21\u0e48"],
+    ["apa", "\u0e2d\u0e30\u0e44\u0e23"], ["siapa", "\u0e43\u0e04\u0e23"], ["saya", "\u0e09\u0e31\u0e19/\u0e1c\u0e21"], ["awak", "\u0e04\u0e38\u0e13/\u0e40\u0e18\u0e2d"]
+  ],
+  s3: [
+    ["selamat", "\u0e1b\u0e25\u0e2d\u0e14\u0e20\u0e31\u0e22/\u0e2a\u0e27\u0e31\u0e2a\u0e14\u0e35"], ["sapaan", "\u0e01\u0e32\u0e23\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22"], ["teguran", "\u0e01\u0e32\u0e23\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22/\u0e15\u0e31\u0e01\u0e40\u0e15\u0e37\u0e2d\u0e19"], ["terima", "\u0e23\u0e31\u0e1a"],
+    ["kasih", "\u0e04\u0e27\u0e32\u0e21\u0e23\u0e31\u0e01 (\u0e02\u0e2d\u0e1a\u0e04\u0e38\u0e13)"], ["sahabat", "\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e19"], ["saudara", "\u0e04\u0e38\u0e13 (\u0e1c\u0e39\u0e49\u0e0a\u0e32\u0e22)"], ["saudari", "\u0e04\u0e38\u0e13 (\u0e1c\u0e39\u0e49\u0e2b\u0e0d\u0e34\u0e07)"],
+    ["gembira", "\u0e14\u0e35\u0e43\u0e08/\u0e22\u0e34\u0e19\u0e14\u0e35"], ["bertemu", "\u0e1e\u0e1a\u0e01\u0e31\u0e19"], ["berjumpa", "\u0e40\u0e08\u0e2d\u0e01\u0e31\u0e19"], ["ucapan", "\u0e04\u0e33\u0e01\u0e25\u0e48\u0e32\u0e27"],
+    ["jemputlah", "\u0e40\u0e0a\u0e34\u0e0d\u0e40\u0e25\u0e22"], ["silakan", "\u0e40\u0e0a\u0e34\u0e0d\u0e04\u0e23\u0e31\u0e1a/\u0e04\u0e48\u0e30"], ["tahniah", "\u0e22\u0e34\u0e19\u0e14\u0e35\u0e14\u0e49\u0e27\u0e22"], ["maafkan", "\u0e02\u0e2d\u0e2d\u0e20\u0e31\u0e22"],
+    ["hormat", "\u0e40\u0e04\u0e32\u0e23\u0e1e"], ["mesra", "\u0e2d\u0e1a\u0e2d\u0e38\u0e48\u0e19/\u0e40\u0e1b\u0e47\u0e19\u0e01\u0e31\u0e19\u0e40\u0e2d\u0e07"], ["senyum", "\u0e22\u0e34\u0e49\u0e21"], ["pulang", "\u0e01\u0e25\u0e31\u0e1a\u0e1a\u0e49\u0e32\u0e19"]
+  ],
+  s4: [
+    ["pertemuan", "\u0e01\u0e32\u0e23\u0e1e\u0e1a\u0e1b\u0e30"], ["perpisahan", "\u0e01\u0e32\u0e23\u0e08\u0e32\u0e01\u0e25\u0e32"], ["kesihatan", "\u0e2a\u0e38\u0e02\u0e20\u0e32\u0e1e"], ["kesejahteraan", "\u0e04\u0e27\u0e32\u0e21\u0e2a\u0e38\u0e02\u0e2a\u0e1a\u0e32\u0e22"],
+    ["persahabatan", "\u0e21\u0e34\u0e15\u0e23\u0e20\u0e32\u0e1e"], ["penghormatan", "\u0e01\u0e32\u0e23\u0e43\u0e2b\u0e49\u0e40\u0e01\u0e35\u0e22\u0e23\u0e15\u0e34"], ["mengucapkan", "\u0e01\u0e25\u0e48\u0e32\u0e27\u0e04\u0e33"], ["mempersilakan", "\u0e40\u0e0a\u0e34\u0e0d\u0e0a\u0e27\u0e19"]
+  ],
+  s5: [
+    ["Assalamualaikum", "\u0e02\u0e2d\u0e04\u0e27\u0e32\u0e21\u0e2a\u0e31\u0e19\u0e15\u0e34\u0e08\u0e07\u0e21\u0e35\u0e41\u0e14\u0e48\u0e17\u0e48\u0e32\u0e19"], ["Waalaikumussalam", "\u0e41\u0e25\u0e30\u0e02\u0e2d\u0e04\u0e27\u0e32\u0e21\u0e2a\u0e31\u0e19\u0e15\u0e34\u0e08\u0e07\u0e21\u0e35\u0e41\u0e14\u0e48\u0e17\u0e48\u0e32\u0e19\u0e40\u0e0a\u0e48\u0e19\u0e01\u0e31\u0e19"],
+    ["bersalam-salaman", "\u0e01\u0e32\u0e23\u0e2a\u0e31\u0e21\u0e1c\u0e31\u0e2a\u0e21\u0e37\u0e2d\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22"], ["beramah-tamah", "\u0e01\u0e32\u0e23\u0e1e\u0e39\u0e14\u0e04\u0e38\u0e22\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e40\u0e1b\u0e47\u0e19\u0e01\u0e31\u0e19\u0e40\u0e2d\u0e07"],
+    ["kesopanan", "\u0e04\u0e27\u0e32\u0e21\u0e2a\u0e38\u0e20\u0e32\u0e1e\u0e40\u0e23\u0e35\u0e22\u0e1a\u0e23\u0e49\u0e2d\u0e22"], ["keakraban", "\u0e04\u0e27\u0e32\u0e21\u0e2a\u0e19\u0e34\u0e17\u0e2a\u0e19\u0e21"]
+  ]
+};
+
+var u3TtsVol = 1.0;
+function u3SetVol(v) { u3TtsVol = parseFloat(v); }
+function u3Stop() { if (window.speechSynthesis) { window.speechSynthesis.cancel(); } }
+function u3Speak(t) {
+  if (!window.speechSynthesis) { return; }
+  u3Stop();
+  var u = new SpeechSynthesisUtterance(t);
+  u.lang = "ms-MY";
+  u.rate = 0.9;
+  u.volume = u3TtsVol;
+  window.speechSynthesis.speak(u);
+}
+
+function u3TtsBar(txt) {
+  var safe = txt.replace(/'/g, "\\'");
+  return '<div class="u3-tts">' +
+    '<button type="button" class="u3-sbtn" onclick="u3Speak(\'' + safe + '\')">\ud83d\udd0a \u0e1f\u0e31\u0e07\u0e40\u0e2a\u0e35\u0e22\u0e07\u0e2d\u0e48\u0e32\u0e19</button>' +
+    '<button type="button" class="u3-sbtn stp" onclick="u3Stop()">\u23f9 \u0e2b\u0e22\u0e38\u0e14\u0e40\u0e2a\u0e35\u0e22\u0e07</button>' +
+    '<span>\u0e04\u0e27\u0e32\u0e21\u0e14\u0e31\u0e07:</span>' +
+    '<input type="range" min="0" max="1" step="0.1" value="' + u3TtsVol + '" onchange="u3SetVol(this.value)" style="width:80px;"/>' +
+  '</div>';
+}
+
+function u3VocabTable(arr) {
+  var all = arr.map(function(x){ return x[0]; }).join(", ");
+  var s = u3TtsBar(all);
+  s += '<table class="u3-tbl"><thead><tr><th>#</th><th>\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c (Bahasa Melayu)</th><th>\u0e04\u0e27\u0e32\u0e21\u0e2b\u0e21\u0e32\u0e22\u0e20\u0e32\u0e29\u0e32\u0e44\u0e17\u0e22</th><th>\u0e1f\u0e31\u0e07</th></tr></thead><tbody>';
+  for (var i = 0; i < arr.length; i++) {
+    s += '<tr><td>' + (i + 1) + '</td><td><strong>' + arr[i][0] + '</strong></td><td>' + arr[i][1] + '</td>' +
+      '<td><button type="button" class="u3-sbtn" onclick="u3Speak(\'' + arr[i][0] + '\')">\ud83d\udd0a</button></td></tr>';
+  }
+  s += '</tbody></table>';
+  return s;
+}
+
+var U3_PAGES = [
+  {
+    bdg: "\u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48 1: \u0e0a\u0e37\u0e48\u0e2d\u0e2b\u0e31\u0e27\u0e02\u0e49\u0e2d\u0e2b\u0e25\u0e31\u0e01",
+    ttl: "1. \u0e2b\u0e19\u0e48\u0e27\u0e22\u0e17\u0e35\u0e48 3 \u0e01\u0e32\u0e23\u0e01\u0e25\u0e48\u0e32\u0e27\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22 (Sapaan Pertemuan dalam Bahasa Melayu)",
+    body: '<div class="u3-box"><strong>\u0e23\u0e32\u0e22\u0e27\u0e34\u0e0a\u0e32:</strong> 11-034-104 \u0e01\u0e32\u0e23\u0e43\u0e0a\u0e49\u0e20\u0e32\u0e29\u0e32\u0e21\u0e25\u0e32\u0e22\u0e39\u0e43\u0e19\u0e0a\u0e35\u0e27\u0e34\u0e15\u0e1b\u0e23\u0e30\u0e08\u0e33\u0e27\u0e31\u0e19 (3 \u0e2b\u0e19\u0e48\u0e27\u0e22\u0e01\u0e34\u0e15 / 4 \u0e0a\u0e31\u0e48\u0e27\u0e42\u0e21\u0e07)<br/>' +
+      '<strong>\u0e2a\u0e32\u0e23\u0e30\u0e2a\u0e33\u0e04\u0e31\u0e0d:</strong> \u0e01\u0e32\u0e23\u0e01\u0e25\u0e48\u0e32\u0e27\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22 (Kata Sapaan dan Ucapan Selamat) \u0e40\u0e1b\u0e47\u0e19\u0e1b\u0e23\u0e30\u0e15\u0e39\u0e14\u0e48\u0e32\u0e19\u0e41\u0e23\u0e01\u0e02\u0e2d\u0e07\u0e01\u0e32\u0e23\u0e2a\u0e23\u0e49\u0e32\u0e07\u0e2a\u0e31\u0e21\u0e1e\u0e31\u0e19\u0e18\u0e20\u0e32\u0e1e\u0e43\u0e19\u0e2a\u0e31\u0e07\u0e04\u0e21\u0e21\u0e25\u0e32\u0e22\u0e39 \u0e0b\u0e36\u0e48\u0e07\u0e15\u0e49\u0e2d\u0e07\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e43\u0e0a\u0e49\u0e43\u0e2b\u0e49\u0e40\u0e2b\u0e21\u0e32\u0e30\u0e2a\u0e21\u0e01\u0e31\u0e1a\u0e0a\u0e48\u0e27\u0e07\u0e40\u0e27\u0e25\u0e32 \u0e2a\u0e16\u0e32\u0e19\u0e20\u0e32\u0e1e\u0e02\u0e2d\u0e07\u0e04\u0e39\u0e48\u0e2a\u0e19\u0e17\u0e19\u0e32 \u0e41\u0e25\u0e30\u0e1a\u0e23\u0e34\u0e1a\u0e17\u0e17\u0e32\u0e07\u0e27\u0e31\u0e12\u0e19\u0e18\u0e23\u0e23\u0e21</div>'
+  },
+  {
+    bdg: "\u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48 2: \u0e27\u0e31\u0e15\u0e16\u0e38\u0e1b\u0e23\u0e30\u0e2a\u0e07\u0e04\u0e4c\u0e01\u0e32\u0e23\u0e40\u0e23\u0e35\u0e22\u0e19\u0e23\u0e39\u0e49",
+    ttl: "2. \u0e27\u0e31\u0e15\u0e16\u0e38\u0e1b\u0e23\u0e30\u0e2a\u0e07\u0e04\u0e4c\u0e01\u0e32\u0e23\u0e40\u0e23\u0e35\u0e22\u0e19\u0e23\u0e39\u0e49 3 \u0e02\u0e49\u0e2d",
+    body: '<ol><li><strong>\u0e14\u0e49\u0e32\u0e19\u0e04\u0e27\u0e32\u0e21\u0e23\u0e39\u0e49 (Knowledge):</strong> \u0e1c\u0e39\u0e49\u0e40\u0e23\u0e35\u0e22\u0e19\u0e2a\u0e32\u0e21\u0e32\u0e23\u0e16\u0e08\u0e33\u0e41\u0e19\u0e01\u0e04\u0e33\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22\u0e15\u0e32\u0e21\u0e0a\u0e48\u0e27\u0e07\u0e40\u0e27\u0e25\u0e32 \u0e04\u0e33\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22\u0e17\u0e32\u0e07\u0e28\u0e32\u0e2a\u0e19\u0e32 \u0e41\u0e25\u0e30\u0e04\u0e33\u0e2d\u0e27\u0e22\u0e1e\u0e23\u0e15\u0e32\u0e21\u0e2b\u0e25\u0e31\u0e01 Tatabahasa Dewan \u0e44\u0e14\u0e49\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e16\u0e39\u0e01\u0e15\u0e49\u0e2d\u0e07</li>' +
+      '<li><strong>\u0e14\u0e49\u0e32\u0e19\u0e17\u0e31\u0e01\u0e29\u0e30 (Skills):</strong> \u0e1c\u0e39\u0e49\u0e40\u0e23\u0e35\u0e22\u0e19\u0e2a\u0e32\u0e21\u0e32\u0e23\u0e16\u0e1f\u0e31\u0e07 \u0e1e\u0e39\u0e14 \u0e2d\u0e48\u0e32\u0e19 \u0e41\u0e25\u0e30\u0e40\u0e02\u0e35\u0e22\u0e19\u0e1a\u0e17\u0e2a\u0e19\u0e17\u0e19\u0e32\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22\u0e41\u0e25\u0e30\u0e16\u0e32\u0e21\u0e2a\u0e32\u0e23\u0e17\u0e38\u0e01\u0e02\u0e4c\u0e2a\u0e38\u0e02\u0e14\u0e34\u0e1a\u0e44\u0e14\u0e49\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e04\u0e25\u0e48\u0e2d\u0e07\u0e41\u0e04\u0e25\u0e48\u0e27</li>' +
+      '<li><strong>\u0e14\u0e49\u0e32\u0e19\u0e01\u0e32\u0e23\u0e1b\u0e23\u0e30\u0e22\u0e38\u0e01\u0e15\u0e4c\u0e43\u0e0a\u0e49 (Application):</strong> \u0e1c\u0e39\u0e49\u0e40\u0e23\u0e35\u0e22\u0e19\u0e2a\u0e32\u0e21\u0e32\u0e23\u0e16\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e43\u0e0a\u0e49\u0e23\u0e30\u0e14\u0e31\u0e1a\u0e20\u0e32\u0e29\u0e32\u0e41\u0e25\u0e30\u0e04\u0e33\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22\u0e44\u0e14\u0e49\u0e40\u0e2b\u0e21\u0e32\u0e30\u0e2a\u0e21\u0e01\u0e31\u0e1a\u0e01\u0e32\u0e25\u0e40\u0e17\u0e28\u0e30\u0e43\u0e19\u0e0a\u0e35\u0e27\u0e34\u0e15\u0e1b\u0e23\u0e30\u0e08\u0e33\u0e27\u0e31\u0e19</li></ol>'
+  },
+  {
+    bdg: "\u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48 3: \u0e04\u0e33\u0e19\u0e34\u0e22\u0e32\u0e21\u0e41\u0e25\u0e30\u0e17\u0e24\u0e29\u0e0e\u0e35\u0e44\u0e27\u0e22\u0e32\u0e01\u0e23\u0e13\u0e4c (1/3)",
+    ttl: "3. \u0e04\u0e27\u0e32\u0e21\u0e2b\u0e21\u0e32\u0e22\u0e02\u0e2d\u0e07 Kata Sapaan (Tatabahasa Dewan / DBP)",
+    body: '<div class="u3-box">\u0e15\u0e32\u0e21\u0e2b\u0e25\u0e31\u0e01 <strong>Tatabahasa Dewan Edisi Ketiga (DBP)</strong> \u0e04\u0e33\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22\u0e08\u0e31\u0e14\u0e2d\u0e22\u0e39\u0e48\u0e43\u0e19\u0e2b\u0e21\u0e27\u0e14 <strong>Kata Tugas (คำทำหน้าที่ทางไวยากรณ์)</strong> \u0e0a\u0e19\u0e34\u0e14 <strong>Kata Seru / Ungkapan Sapaan</strong> \u0e17\u0e35\u0e48\u0e43\u0e0a\u0e49\u0e41\u0e2a\u0e14\u0e07\u0e44\u0e21\u0e15\u0e23\u0e35\u0e08\u0e34\u0e15\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e41\u0e23\u0e01\u0e1e\u0e1a\u0e2b\u0e23\u0e37\u0e2d\u0e08\u0e32\u0e01\u0e25\u0e32 \u0e42\u0e14\u0e22\u0e21\u0e35\u0e04\u0e33\u0e27\u0e48\u0e32 <strong>\"Selamat\"</strong> (\u0e1b\u0e25\u0e2d\u0e14\u0e20\u0e31\u0e22/\u0e2a\u0e31\u0e19\u0e15\u0e34\u0e2a\u0e38\u0e02) \u0e40\u0e1b\u0e47\u0e19\u0e2b\u0e19\u0e48\u0e27\u0e22\u0e2b\u0e25\u0e31\u0e01\u0e19\u0e33\u0e2b\u0e19\u0e49\u0e32\u0e04\u0e33\u0e19\u0e32\u0e21\u0e1a\u0e2d\u0e01\u0e40\u0e27\u0e25\u0e32\u0e2b\u0e23\u0e37\u0e2d\u0e01\u0e34\u0e23\u0e34\u0e22\u0e32</div>'
+  },
+  {
+    bdg: "\u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48 3: \u0e04\u0e33\u0e19\u0e34\u0e22\u0e32\u0e21\u0e41\u0e25\u0e30\u0e17\u0e24\u0e29\u0e0e\u0e35\u0e44\u0e27\u0e22\u0e32\u0e01\u0e23\u0e13\u0e4c (2/3)",
+    ttl: "4. \u0e01\u0e32\u0e23\u0e41\u0e1a\u0e48\u0e07\u0e0a\u0e48\u0e27\u0e07\u0e40\u0e27\u0e25\u0e32\u0e43\u0e19\u0e01\u0e32\u0e23\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22 (4 \u0e0a\u0e48\u0e27\u0e07\u0e40\u0e27\u0e25\u0e32)",
+    body: u3TtsBar("Selamat pagi. Selamat tengah hari. Selamat petang. Selamat malam.") +
+      '<table class="u3-tbl"><thead><tr><th>\u0e2a\u0e33\u0e19\u0e27\u0e19\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22</th><th>\u0e0a\u0e48\u0e27\u0e07\u0e40\u0e27\u0e25\u0e32\u0e17\u0e35\u0e48\u0e43\u0e0a\u0e49</th><th>\u0e04\u0e27\u0e32\u0e21\u0e2b\u0e21\u0e32\u0e22</th></tr></thead><tbody>' +
+      '<tr><td><strong>Selamat pagi</strong></td><td>06.00 - 11.59 \u0e19.</td><td>\u0e2a\u0e27\u0e31\u0e2a\u0e14\u0e35\u0e15\u0e2d\u0e19\u0e40\u0e0a\u0e49\u0e32</td></tr>' +
+      '<tr><td><strong>Selamat tengah hari</strong></td><td>12.00 - 13.59 \u0e19.</td><td>\u0e2a\u0e27\u0e31\u0e2a\u0e14\u0e35\u0e15\u0e2d\u0e19\u0e40\u0e17\u0e35\u0e48\u0e22\u0e07</td></tr>' +
+      '<tr><td><strong>Selamat petang</strong></td><td>14.00 - 18.59 \u0e19.</td><td>\u0e2a\u0e27\u0e31\u0e2a\u0e14\u0e35\u0e15\u0e2d\u0e19\u0e1a\u0e48\u0e32\u0e22/\u0e40\u0e22\u0e47\u0e19</td></tr>' +
+      '<tr><td><strong>Selamat malam</strong></td><td>19.00 \u0e19. \u0e40\u0e1b\u0e47\u0e19\u0e15\u0e49\u0e19\u0e44\u0e1b</td><td>\u0e2a\u0e27\u0e31\u0e2a\u0e14\u0e35\u0e15\u0e2d\u0e19\u0e04\u0e48\u0e33/\u0e23\u0e32\u0e15\u0e23\u0e35\u0e2a\u0e27\u0e31\u0e2a\u0e14\u0e34\u0e4c</td></tr>' +
+      '</tbody></table>'
+  },
+  {
+    bdg: "\u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48 3: \u0e04\u0e33\u0e19\u0e34\u0e22\u0e32\u0e21\u0e41\u0e25\u0e30\u0e17\u0e24\u0e29\u0e0e\u0e35\u0e44\u0e27\u0e22\u0e32\u0e01\u0e23\u0e13\u0e4c (3/3)",
+    ttl: "5. \u0e01\u0e32\u0e23\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22\u0e17\u0e32\u0e07\u0e28\u0e32\u0e2a\u0e19\u0e32\u0e41\u0e25\u0e30\u0e01\u0e32\u0e23\u0e2d\u0e27\u0e22\u0e1e\u0e23\u0e42\u0e2d\u0e01\u0e32\u0e2a\u0e15\u0e48\u0e32\u0e07\u0e46",
+    body: u3TtsBar("Assalamualaikum. Waalaikumussalam. Selamat datang. Selamat jalan. Selamat tinggal.") +
+      '<div class="u3-box"><strong>1. \u0e01\u0e32\u0e23\u0e43\u0e2b\u0e49\u0e2a\u0e25\u0e32\u0e21 (Ucapan Salam):</strong> \u0e0a\u0e32\u0e27\u0e21\u0e38\u0e2a\u0e25\u0e34\u0e21\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22\u0e01\u0e31\u0e19\u0e14\u0e49\u0e27\u0e22 <strong>Assalamualaikum</strong> \u0e41\u0e25\u0e30\u0e1c\u0e39\u0e49\u0e23\u0e31\u0e1a\u0e15\u0e2d\u0e1a\u0e27\u0e48\u0e32 <strong>Waalaikumussalam</strong> \u0e43\u0e0a\u0e49\u0e44\u0e14\u0e49\u0e17\u0e38\u0e01\u0e0a\u0e48\u0e27\u0e07\u0e40\u0e27\u0e25\u0e32<br/>' +
+      '<strong>2. \u0e04\u0e27\u0e32\u0e21\u0e41\u0e15\u0e01\u0e15\u0e48\u0e32\u0e07\u0e02\u0e2d\u0e07 Selamat jalan \u0e01\u0e31\u0e1a Selamat tinggal:</strong><br/>' +
+      '- <strong>Selamat jalan</strong> = \u0e04\u0e19\u0e2d\u0e22\u0e39\u0e48\u0e1e\u0e39\u0e14\u0e2d\u0e27\u0e22\u0e1e\u0e23\u0e43\u0e2b\u0e49 <em>\u0e04\u0e19\u0e17\u0e35\u0e48\u0e01\u0e33\u0e25\u0e31\u0e07\u0e08\u0e30\u0e40\u0e14\u0e34\u0e19\u0e17\u0e32\u0e07\u0e44\u0e1b</em> (\u0e40\u0e14\u0e34\u0e19\u0e17\u0e32\u0e07\u0e1b\u0e25\u0e2d\u0e14\u0e20\u0e31\u0e22)<br/>' +
+      '- <strong>Selamat tinggal</strong> = \u0e04\u0e19\u0e17\u0e35\u0e48\u0e08\u0e30\u0e40\u0e14\u0e34\u0e19\u0e17\u0e32\u0e07\u0e1e\u0e39\u0e14\u0e25\u0e32 <em>\u0e04\u0e19\u0e17\u0e35\u0e48\u0e22\u0e31\u0e07\u0e2d\u0e22\u0e39\u0e48\u0e40\u0e1a\u0e37\u0e49\u0e2d\u0e07\u0e2b\u0e25\u0e31\u0e07</em> (\u0e25\u0e32\u0e01\u0e48\u0e2d\u0e19)</div>'
+  },
+  {
+    bdg: "\u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48 4: \u0e1a\u0e17\u0e2a\u0e19\u0e17\u0e19\u0e32 (76 \u0e04\u0e33)",
+    ttl: "6. \u0e1a\u0e17\u0e2a\u0e19\u0e17\u0e19\u0e32 (Perbualan): \u0e01\u0e32\u0e23\u0e1e\u0e1a\u0e1b\u0e30\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22\u0e43\u0e19\u0e21\u0e2b\u0e32\u0e27\u0e34\u0e17\u0e22\u0e32\u0e25\u0e31\u0e22",
+    body: u3TtsBar("Assalamualaikum, Farah. Selamat pagi! Waalaikumussalam, Danial. Selamat pagi. Apa khabar hari ini? Khabar baik, terima kasih. Bagaimana dengan awak? Saya pun sihat. Lama kita tidak berjumpa. Ya, betul. Saya baru pulang dari kampung halaman semalam. Selamat datang kembali ke kampus kita! Terima kasih banyak, Farah. Saya sangat gembira bertemu dengan awak semula. Saya mesti masuk ke kelas sekarang. Selamat jalan, Danial. Selamat tinggal, Farah. Jumpa lagi!") +
+      '<div class="u3-box">' +
+      '<p><strong>Danial:</strong> Assalamualaikum, Farah. Selamat pagi!<br/><strong>Farah:</strong> Waalaikumussalam, Danial. Selamat pagi. Apa khabar hari ini?<br/><strong>Danial:</strong> Khabar baik, terima kasih. Bagaimana dengan awak?<br/><strong>Farah:</strong> Saya pun sihat. Lama kita tidak berjumpa.<br/><strong>Danial:</strong> Ya, betul. Saya baru pulang dari kampung halaman semalam.<br/><strong>Farah:</strong> Selamat datang kembali ke kampus kita!<br/><strong>Danial:</strong> Terima kasih banyak, Farah. Saya sangat gembira bertemu dengan awak semula. Saya mesti masuk ke kelas sekarang.<br/><strong>Farah:</strong> Selamat jalan, Danial.<br/><strong>Danial:</strong> Selamat tinggal, Farah. Jumpa lagi!</p>' +
+      '</div>'
+  },
+  {
+    bdg: "\u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48 4: \u0e04\u0e33\u0e41\u0e1b\u0e25\u0e41\u0e25\u0e30\u0e27\u0e34\u0e40\u0e04\u0e23\u0e32\u0e30\u0e2b\u0e4c\u0e1a\u0e17\u0e2a\u0e19\u0e17\u0e19\u0e32",
+    ttl: "7. \u0e04\u0e33\u0e41\u0e1b\u0e25\u0e1a\u0e17\u0e2a\u0e19\u0e17\u0e19\u0e32\u0e41\u0e25\u0e30\u0e02\u0e49\u0e2d\u0e2a\u0e31\u0e07\u0e40\u0e01\u0e15\u0e2a\u0e33\u0e19\u0e27\u0e19",
+    body: '<div class="u3-box"><p><strong>\u0e04\u0e33\u0e41\u0e1b\u0e25\u0e20\u0e32\u0e29\u0e32\u0e44\u0e17\u0e22:</strong><br/>\u0e14\u0e32\u0e40\u0e19\u0e35\u0e22\u0e25: \u0e2d\u0e31\u0e2a\u0e2a\u0e30\u0e25\u0e32\u0e21\u0e38\u0e2d\u0e30\u0e25\u0e31\u0e22\u0e01\u0e38\u0e21 \u0e1f\u0e32\u0e23\u0e32\u0e2b\u0e4c \u0e2a\u0e27\u0e31\u0e2a\u0e14\u0e35\u0e15\u0e2d\u0e19\u0e40\u0e0a\u0e49\u0e32!<br/>\u0e1f\u0e32\u0e23\u0e32\u0e2b\u0e4c: \u0e27\u0e30\u0e2d\u0e30\u0e25\u0e31\u0e22\u0e01\u0e38\u0e21\u0e38\u0e2a\u0e2a\u0e30\u0e25\u0e32\u0e21 \u0e14\u0e32\u0e40\u0e19\u0e35\u0e22\u0e25 \u0e2a\u0e27\u0e31\u0e2a\u0e14\u0e35\u0e15\u0e2d\u0e19\u0e40\u0e0a\u0e49\u0e32 \u0e27\u0e31\u0e19\u0e19\u0e35\u0e49\u0e2a\u0e1a\u0e32\u0e22\u0e14\u0e35\u0e44\u0e2b\u0e21?<br/>\u0e14\u0e32\u0e40\u0e19\u0e35\u0e22\u0e25: \u0e2a\u0e1a\u0e32\u0e22\u0e14\u0e35 \u0e02\u0e2d\u0e1a\u0e04\u0e38\u0e13 \u0e41\u0e25\u0e49\u0e27\u0e04\u0e38\u0e13\u0e40\u0e1b\u0e47\u0e19\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e44\u0e23\u0e1a\u0e49\u0e32\u0e07?<br/>\u0e1f\u0e32\u0e23\u0e32\u0e2b\u0e4c: \u0e09\u0e31\u0e19\u0e01\u0e47\u0e2a\u0e1a\u0e32\u0e22\u0e14\u0e35 \u0e40\u0e23\u0e32\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e1e\u0e1a\u0e01\u0e31\u0e19\u0e19\u0e32\u0e19\u0e40\u0e25\u0e22\u0e19\u0e30<br/>\u0e14\u0e32\u0e40\u0e19\u0e35\u0e22\u0e25: \u0e43\u0e0a\u0e48 \u0e16\u0e39\u0e01\u0e15\u0e49\u0e2d\u0e07 \u0e1c\u0e21\u0e40\u0e1e\u0e34\u0e48\u0e07\u0e01\u0e25\u0e31\u0e1a\u0e21\u0e32\u0e08\u0e32\u0e01\u0e1a\u0e49\u0e32\u0e19\u0e40\u0e01\u0e34\u0e14\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e27\u0e32\u0e19\u0e19\u0e35\u0e49<br/>\u0e1f\u0e32\u0e23\u0e32\u0e2b\u0e4c: \u0e22\u0e34\u0e19\u0e14\u0e35\u0e15\u0e49\u0e2d\u0e19\u0e23\u0e31\u0e1a\u0e01\u0e25\u0e31\u0e1a\u0e2a\u0e39\u0e48\u0e27\u0e34\u0e17\u0e22\u0e32\u0e40\u0e02\u0e15\u0e02\u0e2d\u0e07\u0e40\u0e23\u0e32!<br/>\u0e14\u0e32\u0e40\u0e19\u0e35\u0e22\u0e25: \u0e02\u0e2d\u0e1a\u0e04\u0e38\u0e13\u0e21\u0e32\u0e01 \u0e1f\u0e32\u0e23\u0e32\u0e2b\u0e4c \u0e1c\u0e21\u0e14\u0e35\u0e43\u0e08\u0e21\u0e32\u0e01\u0e17\u0e35\u0e48\u0e44\u0e14\u0e49\u0e1e\u0e1a\u0e04\u0e38\u0e13\u0e2d\u0e35\u0e01\u0e04\u0e23\u0e31\u0e49\u0e07 \u0e1c\u0e21\u0e15\u0e49\u0e2d\u0e07\u0e40\u0e02\u0e49\u0e32\u0e40\u0e23\u0e35\u0e22\u0e19\u0e41\u0e25\u0e49\u0e27<br/>\u0e1f\u0e32\u0e23\u0e32\u0e2b\u0e4c: \u0e40\u0e14\u0e34\u0e19\u0e17\u0e32\u0e07\u0e1b\u0e25\u0e2d\u0e14\u0e20\u0e31\u0e22\u0e19\u0e30 \u0e14\u0e32\u0e40\u0e19\u0e35\u0e22\u0e25<br/>\u0e14\u0e32\u0e40\u0e19\u0e35\u0e22\u0e25: \u0e25\u0e32\u0e01\u0e48\u0e2d\u0e19 \u0e1f\u0e32\u0e23\u0e32\u0e2b\u0e4c \u0e41\u0e25\u0e49\u0e27\u0e1e\u0e1a\u0e01\u0e31\u0e19\u0e43\u0e2b\u0e21\u0e48!</p></div>'
+  },
+  {
+    bdg: "\u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48 5: \u0e1a\u0e17\u0e2d\u0e48\u0e32\u0e19 (72 \u0e04\u0e33)",
+    ttl: "8. \u0e1a\u0e17\u0e2d\u0e48\u0e32\u0e19 (Petikan): \u0e21\u0e32\u0e23\u0e22\u0e32\u0e17\u0e01\u0e32\u0e23\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22\u0e43\u0e19\u0e2a\u0e31\u0e07\u0e04\u0e21\u0e21\u0e25\u0e32\u0e22\u0e39",
+    body: u3TtsBar("Budaya memberi sapaan sangat penting dalam masyarakat Melayu. Apabila kita bertemu dengan orang lain, kita digalakkan tersenyum dan mengucapkan salam atau selamat mengikut waktu yang sesuai. Jika bertemu dengan pensyarah atau orang yang lebih tua, kita hendaklah menggunakan bahasa yang sopan serta penuh hormat. Amalan menyapa dengan mesra dapat mengeratkan hubungan persahabatan dan mewujudkan suasana harmoni dalam kehidupan bermasyarakat.") +
+      '<div class="u3-box">' +
+      '<p><strong>\u0e1a\u0e17\u0e2d\u0e48\u0e32\u0e19\u0e20\u0e32\u0e29\u0e32\u0e21\u0e25\u0e32\u0e22\u0e39:</strong><br/>Budaya memberi sapaan sangat penting dalam masyarakat Melayu. Apabila kita bertemu dengan orang lain, kita digalakkan tersenyum dan mengucapkan salam atau selamat mengikut waktu yang sesuai. Jika bertemu dengan pensyarah atau orang yang lebih tua, kita hendaklah menggunakan bahasa yang sopan serta penuh hormat. Amalan menyapa dengan mesra dapat mengeratkan hubungan persahabatan dan mewujudkan suasana harmoni dalam kehidupan bermasyarakat.</p>' +
+      '</div>'
+  },
+  {
+    bdg: "\u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48 5: \u0e04\u0e33\u0e41\u0e1b\u0e25\u0e1a\u0e17\u0e2d\u0e48\u0e32\u0e19",
+    ttl: "9. \u0e04\u0e33\u0e41\u0e1b\u0e25\u0e1a\u0e17\u0e2d\u0e48\u0e32\u0e19\u0e41\u0e25\u0e30\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e2a\u0e33\u0e04\u0e31\u0e0d\u0e08\u0e32\u0e01\u0e40\u0e23\u0e37\u0e48\u0e2d\u0e07",
+    body: '<div class="u3-box"><p><strong>\u0e04\u0e33\u0e41\u0e1b\u0e25\u0e20\u0e32\u0e29\u0e32\u0e44\u0e17\u0e22:</strong><br/>\u0e27\u0e31\u0e12\u0e19\u0e18\u0e23\u0e23\u0e21\u0e01\u0e32\u0e23\u0e01\u0e25\u0e48\u0e32\u0e27\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22\u0e21\u0e35\u0e04\u0e27\u0e32\u0e21\u0e2a\u0e33\u0e04\u0e31\u0e0d\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e22\u0e34\u0e48\u0e07\u0e43\u0e19\u0e2a\u0e31\u0e07\u0e04\u0e21\u0e21\u0e25\u0e32\u0e22\u0e39 \u0e40\u0e21\u0e37\u0e48\u0e2d\u0e40\u0e23\u0e32\u0e1e\u0e1a\u0e1b\u0e30\u0e01\u0e31\u0e1a\u0e1c\u0e39\u0e49\u0e2d\u0e37\u0e48\u0e19 \u0e40\u0e23\u0e32\u0e44\u0e14\u0e49\u0e23\u0e31\u0e1a\u0e01\u0e32\u0e23\u0e2a\u0e48\u0e07\u0e40\u0e2a\u0e23\u0e34\u0e21\u0e43\u0e2b\u0e49\u0e22\u0e34\u0e49\u0e21\u0e41\u0e25\u0e30\u0e01\u0e25\u0e48\u0e32\u0e27\u0e2a\u0e25\u0e32\u0e21\u0e2b\u0e23\u0e37\u0e2d\u0e04\u0e33\u0e2a\u0e27\u0e31\u0e2a\u0e14\u0e35\u0e15\u0e32\u0e21\u0e0a\u0e48\u0e27\u0e07\u0e40\u0e27\u0e25\u0e32\u0e17\u0e35\u0e48\u0e40\u0e2b\u0e21\u0e32\u0e30\u0e2a\u0e21 \u0e2b\u0e32\u0e01\u0e1e\u0e1a\u0e01\u0e31\u0e1a\u0e2d\u0e32\u0e08\u0e32\u0e23\u0e22\u0e4c\u0e2b\u0e23\u0e37\u0e2d\u0e1c\u0e39\u0e49\u0e2d\u0e32\u0e27\u0e38\u0e42\u0e2a\u0e01\u0e27\u0e48\u0e32 \u0e40\u0e23\u0e32\u0e04\u0e27\u0e23\u0e43\u0e0a\u0e49\u0e20\u0e32\u0e29\u0e32\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e20\u0e32\u0e1e\u0e41\u0e25\u0e30\u0e40\u0e15\u0e47\u0e21\u0e44\u0e1b\u0e14\u0e49\u0e27\u0e22\u0e04\u0e27\u0e32\u0e21\u0e40\u0e04\u0e32\u0e23\u0e1e \u0e01\u0e32\u0e23\u0e1b\u0e0f\u0e34\u0e1a\u0e31\u0e15\u0e34\u0e15\u0e19\u0e14\u0e49\u0e27\u0e22\u0e01\u0e32\u0e23\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e40\u0e1b\u0e47\u0e19\u0e01\u0e31\u0e19\u0e40\u0e2d\u0e07\u0e0a\u0e48\u0e27\u0e22\u0e01\u0e23\u0e30\u0e0a\u0e31\u0e1a\u0e21\u0e34\u0e15\u0e23\u0e20\u0e32\u0e1e\u0e41\u0e25\u0e30\u0e2a\u0e23\u0e49\u0e32\u0e07\u0e1a\u0e23\u0e23\u0e22\u0e32\u0e01\u0e32\u0e28\u0e17\u0e35\u0e48\u0e01\u0e25\u0e21\u0e40\u0e01\u0e25\u0e35\u0e22\u0e27\u0e43\u0e19\u0e2a\u0e31\u0e07\u0e04\u0e21</p></div>'
+  },
+  {
+    bdg: "\u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48 6 (1/5): \u0e23\u0e27\u0e21 54 \u0e04\u0e33",
+    ttl: "10. \u0e40\u0e23\u0e35\u0e22\u0e19\u0e23\u0e39\u0e49\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c Kosa Kata: \u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48 1 \u0e04\u0e33 1 \u0e1e\u0e22\u0e32\u0e07\u0e04\u0e4c (4 \u0e04\u0e33)",
+    body: u3VocabTable(U3_VOCAB.s1)
+  },
+  {
+    bdg: "\u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48 6 (2/5): \u0e23\u0e27\u0e21 54 \u0e04\u0e33",
+    ttl: "11. \u0e40\u0e23\u0e35\u0e22\u0e19\u0e23\u0e39\u0e49\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c Kosa Kata: \u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48 2 \u0e04\u0e33 2 \u0e1e\u0e22\u0e32\u0e07\u0e04\u0e4c (16 \u0e04\u0e33)",
+    body: u3VocabTable(U3_VOCAB.s2)
+  },
+  {
+    bdg: "\u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48 6 (3/5): \u0e23\u0e27\u0e21 54 \u0e04\u0e33",
+    ttl: "12. \u0e40\u0e23\u0e35\u0e22\u0e19\u0e23\u0e39\u0e49\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c Kosa Kata: \u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48 3 \u0e04\u0e33 3 \u0e1e\u0e22\u0e32\u0e07\u0e04\u0e4c (20 \u0e04\u0e33)",
+    body: u3VocabTable(U3_VOCAB.s3)
+  },
+  {
+    bdg: "\u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48 6 (4/5): \u0e23\u0e27\u0e21 54 \u0e04\u0e33",
+    ttl: "13. \u0e40\u0e23\u0e35\u0e22\u0e19\u0e23\u0e39\u0e49\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c Kosa Kata: \u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48 4 \u0e04\u0e33 4 \u0e1e\u0e22\u0e32\u0e07\u0e04\u0e4c (8 \u0e04\u0e33)",
+    body: u3VocabTable(U3_VOCAB.s4)
+  },
+  {
+    bdg: "\u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48 6 (5/5): \u0e04\u0e23\u0e1a 54 \u0e04\u0e33",
+    ttl: "14. \u0e40\u0e23\u0e35\u0e22\u0e19\u0e23\u0e39\u0e49\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c Kosa Kata: \u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48 5 \u0e04\u0e33 5 \u0e1e\u0e22\u0e32\u0e07\u0e04\u0e4c (6 \u0e04\u0e33)",
+    body: u3VocabTable(U3_VOCAB.s5)
+  },
+  {
+    bdg: "\u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48 7: \u0e1b\u0e23\u0e30\u0e42\u0e22\u0e04\u0e41\u0e25\u0e30\u0e2a\u0e33\u0e19\u0e27\u0e19 (7 \u0e1b\u0e23\u0e30\u0e42\u0e22\u0e04 \u0e44\u0e21\u0e48\u0e40\u0e01\u0e34\u0e19 2 \u0e04\u0e33)",
+    ttl: "15. \u0e1b\u0e23\u0e30\u0e42\u0e22\u0e04\u0e41\u0e25\u0e30\u0e2a\u0e33\u0e19\u0e27\u0e19\u0e17\u0e35\u0e48\u0e43\u0e0a\u0e49\u0e1a\u0e48\u0e2d\u0e22 Ayat dan Ungkapan",
+    body: u3TtsBar("Selamat pagi. Apa khabar? Khabar baik. Selamat datang. Selamat jalan. Selamat tinggal. Jumpa lagi.") +
+      '<table class="u3-tbl"><thead><tr><th>#</th><th>\u0e1b\u0e23\u0e30\u0e42\u0e22\u0e04/\u0e2a\u0e33\u0e19\u0e27\u0e19 (2 \u0e04\u0e33)</th><th>\u0e04\u0e27\u0e32\u0e21\u0e2b\u0e21\u0e32\u0e22\u0e20\u0e32\u0e29\u0e32\u0e44\u0e17\u0e22</th><th>\u0e1f\u0e31\u0e07</th></tr></thead><tbody>' +
+      '<tr><td>1</td><td><strong>Selamat pagi.</strong></td><td>\u0e2a\u0e27\u0e31\u0e2a\u0e14\u0e35\u0e15\u0e2d\u0e19\u0e40\u0e0a\u0e49\u0e32</td><td><button type="button" class="u3-sbtn" onclick="u3Speak(\'Selamat pagi.\')">\ud83d\udd0a</button></td></tr>' +
+      '<tr><td>2</td><td><strong>Apa khabar?</strong></td><td>\u0e2a\u0e1a\u0e32\u0e22\u0e14\u0e35\u0e44\u0e2b\u0e21?</td><td><button type="button" class="u3-sbtn" onclick="u3Speak(\'Apa khabar?\')">\ud83d\udd0a</button></td></tr>' +
+      '<tr><td>3</td><td><strong>Khabar baik.</strong></td><td>\u0e2a\u0e1a\u0e32\u0e22\u0e14\u0e35</td><td><button type="button" class="u3-sbtn" onclick="u3Speak(\'Khabar baik.\')">\ud83d\udd0a</button></td></tr>' +
+      '<tr><td>4</td><td><strong>Selamat datang.</strong></td><td>\u0e22\u0e34\u0e19\u0e14\u0e35\u0e15\u0e49\u0e2d\u0e19\u0e23\u0e31\u0e1a</td><td><button type="button" class="u3-sbtn" onclick="u3Speak(\'Selamat datang.\')">\ud83d\udd0a</button></td></tr>' +
+      '<tr><td>5</td><td><strong>Selamat jalan.</strong></td><td>\u0e40\u0e14\u0e34\u0e19\u0e17\u0e32\u0e07\u0e1b\u0e25\u0e2d\u0e14\u0e20\u0e31\u0e22</td><td><button type="button" class="u3-sbtn" onclick="u3Speak(\'Selamat jalan.\')">\ud83d\udd0a</button></td></tr>' +
+      '<tr><td>6</td><td><strong>Selamat tinggal.</strong></td><td>\u0e25\u0e32\u0e01\u0e48\u0e2d\u0e19</td><td><button type="button" class="u3-sbtn" onclick="u3Speak(\'Selamat tinggal.\')">\ud83d\udd0a</button></td></tr>' +
+      '<tr><td>7</td><td><strong>Jumpa lagi.</strong></td><td>\u0e41\u0e25\u0e49\u0e27\u0e1e\u0e1a\u0e01\u0e31\u0e19\u0e43\u0e2b\u0e21\u0e48</td><td><button type="button" class="u3-sbtn" onclick="u3Speak(\'Jumpa lagi.\')">\ud83d\udd0a</button></td></tr>' +
+      '</tbody></table>'
+  },
+  {
+    bdg: "\u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48 8: \u0e02\u0e49\u0e2d\u0e04\u0e27\u0e23\u0e23\u0e30\u0e27\u0e31\u0e07 (1/2)",
+    ttl: "16. \u0e02\u0e49\u0e2d\u0e1c\u0e34\u0e14\u0e1e\u0e25\u0e32\u0e14\u0e17\u0e35\u0e48\u0e1e\u0e1a\u0e1a\u0e48\u0e2d\u0e22 Nota Kesalahan Umum (\u0e01\u0e23\u0e13\u0e35\u0e17\u0e35\u0e48 1 - 4)",
+    body: '<div class="u3-warn"><strong>\u0e01\u0e23\u0e13\u0e35\u0e17\u0e35\u0e48 1 \u0e01\u0e32\u0e23\u0e43\u0e0a\u0e49 Selamat petang \u0e01\u0e31\u0e1a Selamat malam \u0e2a\u0e25\u0e31\u0e1a\u0e01\u0e31\u0e19:</strong> \u0e40\u0e27\u0e25\u0e32 17.00-18.30 \u0e19. \u0e22\u0e31\u0e07\u0e40\u0e1b\u0e47\u0e19\u0e0a\u0e48\u0e27\u0e07\u0e40\u0e22\u0e47\u0e19 \u0e15\u0e49\u0e2d\u0e07\u0e43\u0e0a\u0e49 Selamat petang \u0e08\u0e30\u0e43\u0e0a\u0e49 Selamat malam \u0e15\u0e31\u0e49\u0e07\u0e41\u0e15\u0e48 19.00 \u0e19. \u0e40\u0e1b\u0e47\u0e19\u0e15\u0e49\u0e19\u0e44\u0e1b</div>' +
+      '<div class="u3-warn"><strong>\u0e01\u0e23\u0e13\u0e35\u0e17\u0e35\u0e48 2 \u0e01\u0e32\u0e23\u0e43\u0e0a\u0e49 Selamat jalan \u0e41\u0e25\u0e30 Selamat tinggal \u0e2a\u0e25\u0e31\u0e1a\u0e1a\u0e17\u0e1a\u0e32\u0e17\u0e1c\u0e39\u0e49\u0e1e\u0e39\u0e14:</strong> \u0e1c\u0e39\u0e49\u0e17\u0e35\u0e48\u0e01\u0e33\u0e25\u0e31\u0e07\u0e08\u0e30\u0e40\u0e14\u0e34\u0e19\u0e2d\u0e2d\u0e01\u0e44\u0e1b\u0e15\u0e49\u0e2d\u0e07\u0e1e\u0e39\u0e14 Selamat tinggal \u0e2a\u0e48\u0e27\u0e19\u0e1c\u0e39\u0e49\u0e17\u0e35\u0e48\u0e2d\u0e22\u0e39\u0e48\u0e23\u0e2d\u0e2a\u0e48\u0e07\u0e1e\u0e39\u0e14 Selamat jalan</div>' +
+      '<div class="u3-warn"><strong>\u0e01\u0e23\u0e13\u0e35\u0e17\u0e35\u0e48 3 \u0e01\u0e32\u0e23\u0e43\u0e0a\u0e49\u0e04\u0e33\u0e27\u0e48\u0e32 \"Hai\" \u0e01\u0e31\u0e1a\u0e2d\u0e32\u0e08\u0e32\u0e23\u0e22\u0e4c\u0e2b\u0e23\u0e37\u0e2d\u0e1c\u0e39\u0e49\u0e43\u0e2b\u0e0d\u0e48:</strong> \"Hai\" \u0e40\u0e1b\u0e47\u0e19\u0e20\u0e32\u0e29\u0e32\u0e44\u0e21\u0e48\u0e40\u0e1b\u0e47\u0e19\u0e17\u0e32\u0e07\u0e01\u0e32\u0e23\u0e2a\u0e33\u0e2b\u0e23\u0e31\u0e1a\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e19\u0e2a\u0e19\u0e34\u0e17 \u0e2b\u0e32\u0e01\u0e17\u0e31\u0e01\u0e2d\u0e32\u0e08\u0e32\u0e23\u0e22\u0e4c\u0e15\u0e49\u0e2d\u0e07\u0e43\u0e0a\u0e49 Selamat pagi, Prof./Cikgu \u0e2b\u0e23\u0e37\u0e2d Assalamualaikum</div>' +
+      '<div class="u3-warn"><strong>\u0e01\u0e23\u0e13\u0e35\u0e17\u0e35\u0e48 4 \u0e01\u0e32\u0e23\u0e2a\u0e30\u0e01\u0e14\u0e04\u0e33\u0e27\u0e48\u0e32 khabar \u0e40\u0e1b\u0e47\u0e19 kabar:</strong> \u0e43\u0e19\u0e20\u0e32\u0e29\u0e32\u0e21\u0e25\u0e32\u0e22\u0e39\u0e21\u0e32\u0e15\u0e23\u0e10\u0e32\u0e19\u0e15\u0e49\u0e2d\u0e07\u0e21\u0e35\u0e15\u0e31\u0e27 h \u0e40\u0e2a\u0e21\u0e2d \u0e04\u0e37\u0e2d Apa khabar? \u0e41\u0e25\u0e30 Khabar baik</div>'
+  },
+  {
+    bdg: "\u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48 8: \u0e02\u0e49\u0e2d\u0e04\u0e27\u0e23\u0e23\u0e30\u0e27\u0e31\u0e07 (2/2)",
+    ttl: "17. \u0e02\u0e49\u0e2d\u0e1c\u0e34\u0e14\u0e1e\u0e25\u0e32\u0e14\u0e17\u0e35\u0e48\u0e1e\u0e1a\u0e1a\u0e48\u0e2d\u0e22 Nota Kesalahan Umum (\u0e01\u0e23\u0e13\u0e35\u0e17\u0e35\u0e48 5 - 8)",
+    body: '<div class="u3-warn"><strong>\u0e01\u0e23\u0e13\u0e35\u0e17\u0e35\u0e48 5 \u0e01\u0e32\u0e23\u0e43\u0e0a\u0e49\u0e2a\u0e23\u0e23\u0e1e\u0e19\u0e32\u0e21 \"awak\" \u0e2b\u0e23\u0e37\u0e2d \"kamu\" \u0e01\u0e31\u0e1a\u0e1c\u0e39\u0e49\u0e2d\u0e32\u0e27\u0e38\u0e42\u0e2a:</strong> \u0e43\u0e19\u0e20\u0e32\u0e29\u0e32\u0e21\u0e25\u0e32\u0e22\u0e39\u0e2b\u0e49\u0e32\u0e21\u0e16\u0e32\u0e21\u0e1c\u0e39\u0e49\u0e43\u0e2b\u0e0d\u0e48\u0e27\u0e48\u0e32 Apa khabar awak? \u0e43\u0e2b\u0e49\u0e43\u0e0a\u0e49\u0e04\u0e33\u0e40\u0e23\u0e35\u0e22\u0e01\u0e2a\u0e16\u0e32\u0e19\u0e30\u0e41\u0e17\u0e19 \u0e40\u0e0a\u0e48\u0e19 Apa khabar, cikgu?</div>' +
+      '<div class="u3-warn"><strong>\u0e01\u0e23\u0e13\u0e35\u0e17\u0e35\u0e48 6 \u0e01\u0e32\u0e23\u0e43\u0e0a\u0e49 Selamat malam \u0e43\u0e19\u0e04\u0e27\u0e32\u0e21\u0e2b\u0e21\u0e32\u0e22 \"Good night\":</strong> Selamat malam \u0e43\u0e0a\u0e49\u0e44\u0e14\u0e49\u0e17\u0e31\u0e49\u0e07\u0e15\u0e2d\u0e19\u0e41\u0e23\u0e01\u0e1e\u0e1a\u0e43\u0e19\u0e0a\u0e48\u0e27\u0e07\u0e04\u0e48\u0e33\u0e41\u0e25\u0e30\u0e15\u0e2d\u0e19\u0e1a\u0e2d\u0e01\u0e25\u0e32\u0e40\u0e02\u0e49\u0e32\u0e19\u0e2d\u0e19 (\u0e2b\u0e23\u0e37\u0e2d\u0e43\u0e0a\u0e49 Selamat tidur)</div>' +
+      '<div class="u3-warn"><strong>\u0e01\u0e23\u0e13\u0e35\u0e17\u0e35\u0e48 7 \u0e01\u0e32\u0e23\u0e41\u0e1b\u0e25\u0e15\u0e23\u0e07\u0e15\u0e31\u0e27\u0e08\u0e32\u0e01\u0e20\u0e32\u0e29\u0e32\u0e44\u0e17\u0e22 \"\u0e22\u0e34\u0e19\u0e14\u0e35\u0e17\u0e35\u0e48\u0e44\u0e14\u0e49\u0e23\u0e39\u0e49\u0e08\u0e31\u0e01\":</strong> \u0e15\u0e49\u0e2d\u0e07\u0e43\u0e0a\u0e49 Gembira bertemu dengan anda / Selamat berkenalan \u0e44\u0e21\u0e48\u0e43\u0e0a\u0e48 Gembira tahu</div>' +
+      '<div class="u3-warn"><strong>\u0e01\u0e23\u0e13\u0e35\u0e17\u0e35\u0e48 8 \u0e01\u0e32\u0e23\u0e2d\u0e2d\u0e01\u0e40\u0e2a\u0e35\u0e22\u0e07 Selamat \u0e40\u0e1b\u0e47\u0e19 \u0e40\u0e0b-\u0e25\u0e32-\u0e21\u0e31\u0e14:</strong> \u0e1e\u0e22\u0e32\u0e07\u0e04\u0e4c\u0e41\u0e23\u0e01\u0e04\u0e37\u0e2d e pepet (/\u0259/) \u0e2d\u0e48\u0e32\u0e19\u0e2a\u0e31\u0e49\u0e19\u0e46 \u0e27\u0e48\u0e32 \u0e40\u0e0b\u0e2d-\u0e25\u0e32-\u0e21\u0e31\u0e14</div>'
+  },
+  {
+    bdg: "\u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48 9: \u0e17\u0e1a\u0e17\u0e27\u0e19\u0e41\u0e25\u0e30\u0e2a\u0e23\u0e38\u0e1b\u0e1a\u0e17\u0e40\u0e23\u0e35\u0e22\u0e19",
+    ttl: "18. \u0e17\u0e1a\u0e17\u0e27\u0e19\u0e40\u0e19\u0e37\u0e49\u0e2d\u0e2b\u0e32\u0e41\u0e25\u0e30\u0e2a\u0e23\u0e38\u0e1b\u0e2b\u0e25\u0e31\u0e01\u0e01\u0e32\u0e23\u0e01\u0e25\u0e48\u0e32\u0e27\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22",
+    body: '<div class="u3-box"><strong>\u0e2a\u0e23\u0e38\u0e1b\u0e2b\u0e31\u0e27\u0e43\u0e08\u0e2b\u0e19\u0e48\u0e27\u0e22\u0e17\u0e35\u0e48 3:</strong><ul>' +
+      '<li>\u0e17\u0e31\u0e01\u0e15\u0e32\u0e21\u0e40\u0e27\u0e25\u0e32: <strong>pagi</strong> (\u0e40\u0e0a\u0e49\u0e32) ➔ <strong>tengah hari</strong> (\u0e40\u0e17\u0e35\u0e48\u0e22\u0e07) ➔ <strong>petang</strong> (\u0e1a\u0e48\u0e32\u0e22/\u0e40\u0e22\u0e47\u0e19) ➔ <strong>malam</strong> (\u0e04\u0e48\u0e33)</li>' +
+      '<li>\u0e16\u0e32\u0e21\u0e2a\u0e32\u0e23\u0e17\u0e38\u0e01\u0e02\u0e4c\u0e2a\u0e38\u0e02\u0e14\u0e34\u0e1a: <strong>Apa khabar?</strong> ➔ \u0e15\u0e2d\u0e1a <strong>Khabar baik, terima kasih.</strong></li>' +
+      '<li>\u0e15\u0e49\u0e2d\u0e19\u0e23\u0e31\u0e1a\u0e41\u0e25\u0e30\u0e2d\u0e33\u0e25\u0e32: <strong>Selamat datang</strong> (\u0e22\u0e34\u0e19\u0e14\u0e35\u0e15\u0e49\u0e2d\u0e19\u0e23\u0e31\u0e1a) / <strong>Selamat jalan</strong> (\u0e40\u0e14\u0e34\u0e19\u0e17\u0e32\u0e07\u0e1b\u0e25\u0e2d\u0e14\u0e20\u0e31\u0e22) / <strong>Selamat tinggal</strong> (\u0e25\u0e32\u0e01\u0e48\u0e2d\u0e19)</li></ul></div>'
+  },
+  {
+    bdg: "\u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48 9: \u0e40\u0e17\u0e04\u0e19\u0e34\u0e04\u0e01\u0e32\u0e23\u0e08\u0e33",
+    ttl: "19. \u0e40\u0e17\u0e04\u0e19\u0e34\u0e04\u0e01\u0e32\u0e23\u0e08\u0e33\u0e2a\u0e33\u0e2b\u0e23\u0e31\u0e1a\u0e19\u0e31\u0e01\u0e28\u0e36\u0e01\u0e29\u0e32\u0e44\u0e17\u0e22 (Mnemonic)",
+    body: '<div class="u3-box" style="border-left-color:#d97706;"><strong>\u0e2a\u0e39\u0e15\u0e23\u0e08\u0e33\u0e41\u0e22\u0e01 jalan \u0e01\u0e31\u0e1a tinggal \u0e44\u0e21\u0e48\u0e21\u0e35\u0e27\u0e31\u0e19\u0e2a\u0e25\u0e31\u0e1a:</strong><br/>' +
+      '1. <strong>jalan = \u0e40\u0e14\u0e34\u0e19\u0e17\u0e32\u0e07:</strong> \u0e43\u0e04\u0e23\u0e01\u0e33\u0e25\u0e31\u0e07\u0e01\u0e49\u0e32\u0e27\u0e40\u0e14\u0e34\u0e19\u0e2d\u0e2d\u0e01\u0e44\u0e1b \u0e43\u0e2b\u0e49\u0e2d\u0e27\u0e22\u0e1e\u0e23\u0e40\u0e02\u0e32\u0e27\u0e48\u0e32 <em>Selamat jalan</em><br/>' +
+      '2. <strong>tinggal = \u0e2d\u0e22\u0e39\u0e48\u0e17\u0e35\u0e48\u0e40\u0e14\u0e34\u0e21:</strong> \u0e43\u0e04\u0e23\u0e22\u0e31\u0e07\u0e1e\u0e31\u0e01\u0e2d\u0e22\u0e39\u0e48\u0e17\u0e35\u0e48\u0e40\u0e14\u0e34\u0e21 \u0e43\u0e2b\u0e49\u0e1a\u0e2d\u0e01\u0e25\u0e32\u0e40\u0e02\u0e32\u0e27\u0e48\u0e32 <em>Selamat tinggal</em><br/>' +
+      '3. <strong>\u0e2a\u0e39\u0e15\u0e23 4 \u0e0a\u0e48\u0e27\u0e07\u0e40\u0e27\u0e25\u0e32:</strong> \"\u0e1b\u0e32-\u0e01\u0e35 (\u0e40\u0e0a\u0e49\u0e32) \u0e40\u0e15\u0e2d-\u0e07\u0e30\u0e2e\u0e4c-\u0e2e\u0e32-\u0e23\u0e35 (\u0e40\u0e17\u0e35\u0e48\u0e22\u0e07) \u0e40\u0e1b\u0e2d-\u0e15\u0e31\u0e07 (\u0e40\u0e22\u0e47\u0e19) \u0e21\u0e32-\u0e25\u0e31\u0e21 (\u0e04\u0e48\u0e33)\"</div>'
+  },
+  {
+    bdg: "\u0e2a\u0e48\u0e27\u0e19\u0e17\u0e35\u0e48 10: \u0e1a\u0e23\u0e23\u0e13\u0e32\u0e19\u0e38\u0e01\u0e23\u0e21 Bibliografi (10 \u0e41\u0e2b\u0e25\u0e48\u0e07)",
+    ttl: "20. \u0e1a\u0e23\u0e23\u0e13\u0e32\u0e19\u0e38\u0e01\u0e23\u0e21 Bibliografi (2021 - 2025)",
+    body: '<ol style="font-size:13.5px; line-height:1.7;">' +
+      '<li>Nik Safiah Karim, Farid M. Onn, Hashim Haji Musa, &amp; Abdul Hamid Mahmood. (2015). <em>Tatabahasa Dewan Edisi Ketiga</em>. Kuala Lumpur: Dewan Bahasa dan Pustaka. <a href="https://prpm.dbp.gov.my/" target="_blank" rel="noopener">https://prpm.dbp.gov.my/</a></li>' +
+      '<li>Dewan Bahasa dan Pustaka. (2021). <em>Kamus Dewan Perdana</em>. Kuala Lumpur: DBP. <a href="https://www.dbp.gov.my/" target="_blank" rel="noopener">https://www.dbp.gov.my/</a></li>' +
+      '<li>Asmah Haji Omar. (2021). <em>Nahu Melayu Mutakhir (Edisi Kelima)</em>. Kuala Lumpur: Dewan Bahasa dan Pustaka. <a href="https://scholar.google.com/scholar?q=Nahu+Melayu+Mutakhir+Asmah+Haji+Omar" target="_blank" rel="noopener">Google Scholar</a></li>' +
+      '<li>Zulkifley Hamid. (2022). Kesantunan Bahasa dalam Sapaan Masyarakat Melayu. <em>Jurnal Bahasa</em>, 22(2), 145-168. <a href="https://jurnal.dbp.my/index.php/jurnalbahasa" target="_blank" rel="noopener">https://jurnal.dbp.my/index.php/jurnalbahasa</a></li>' +
+      '<li>Marlyna Maros. (2021). <em>Pragmatik dan Kesantunan Berbahasa</em>. Bangi: Penerbit UKM. <a href="https://scholar.google.com/scholar?q=Pragmatik+dan+Kesantunan+Berbahasa+Marlyna+Maros" target="_blank" rel="noopener">Google Scholar</a></li>' +
+      '<li>Nor Hashimah Jalaluddin. (2022). <em>Semantik dan Pragmatik Bahasa Melayu</em>. Kuala Lumpur: DBP. <a href="https://scholar.google.com/scholar?q=Semantik+dan+Pragmatik+Nor+Hashimah+Jalaluddin" target="_blank" rel="noopener">Google Scholar</a></li>' +
+      '<li>Che Ibrahim Salleh. (2023). Penggunaan Kata Sapaan dan Ucapan Selamat dalam Kalangan Pelajar Antarabangsa. <em>GEMA Online Journal of Language Studies</em>, 23(3), 78-95. <a href="https://ejournal.ukm.my/gema" target="_blank" rel="noopener">https://ejournal.ukm.my/gema</a></li>' +
+      '<li>Siti Hajar Abdul Aziz. (2024). <em>Bahasa Melayu Komunikasi</em>. Shah Alam: Oxford Fajar. <a href="https://scholar.google.com/scholar?q=Bahasa+Melayu+Komunikasi+Siti+Hajar+Abdul+Aziz" target="_blank" rel="noopener">Google Scholar</a></li>' +
+      '<li>Nurul Huda Hassan, &amp; Ahmad Zamri Mansor. (2024). Keberkesanan Modul Pembelajaran Kendiri Bahasa Melayu Asas. <em>Jurnal Pendidikan Malaysia</em>, 49(1), 33-47. <a href="https://ejournal.ukm.my/jpend" target="_blank" rel="noopener">https://ejournal.ukm.my/jpend</a></li>' +
+      '<li>Muhammad Ariff Ahmad. (2025). Pendekatan Multimedia Interaktif dalam Pengajaran Sapaan dan Perbualan Bahasa Melayu. <em>Malaysian Journal of Learning and Instruction</em>, 22(1), 112-130. <a href="https://e-journal.uum.edu.my/index.php/mjli" target="_blank" rel="noopener">https://e-journal.uum.edu.my/index.php/mjli</a></li>' +
+      '</ol>'
+  }
+];
+
+var U3_Q = [
+  { id: "Q01", lv: "Remember", comp: "\u0e01\u0e32\u0e23\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22\u0e15\u0e32\u0e21\u0e0a\u0e48\u0e27\u0e07\u0e40\u0e27\u0e25\u0e32", media: "m01",
+    q: "\u0e1f\u0e31\u0e07\u0e40\u0e2a\u0e35\u0e22\u0e07\u0e41\u0e25\u0e30\u0e14\u0e39\u0e20\u0e32\u0e1e\u0e0a\u0e48\u0e27\u0e07\u0e40\u0e27\u0e25\u0e32 08.30 \u0e19. \u0e04\u0e33\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22\u0e17\u0e35\u0e48\u0e44\u0e14\u0e49\u0e22\u0e34\u0e19\u0e2b\u0e21\u0e32\u0e22\u0e16\u0e36\u0e07\u0e02\u0e49\u0e2d\u0e43\u0e14?",
+    o: ["\u0e2a\u0e27\u0e31\u0e2a\u0e14\u0e35\u0e15\u0e2d\u0e19\u0e40\u0e0a\u0e49\u0e32", "\u0e2a\u0e27\u0e31\u0e2a\u0e14\u0e35\u0e15\u0e2d\u0e19\u0e40\u0e17\u0e35\u0e48\u0e22\u0e07", "\u0e2a\u0e27\u0e31\u0e2a\u0e14\u0e35\u0e15\u0e2d\u0e19\u0e40\u0e22\u0e47\u0e19", "\u0e2a\u0e27\u0e31\u0e2a\u0e14\u0e35\u0e15\u0e2d\u0e19\u0e04\u0e48\u0e33"],
+    exp: "Selamat pagi \u0e41\u0e1b\u0e25\u0e27\u0e48\u0e32 \u0e2a\u0e27\u0e31\u0e2a\u0e14\u0e35\u0e15\u0e2d\u0e19\u0e40\u0e0a\u0e49\u0e32 \u0e43\u0e0a\u0e49\u0e15\u0e31\u0e49\u0e07\u0e41\u0e15\u0e48 06.00 - 11.59 \u0e19." },
+  { id: "Q02", lv: "Remember", comp: "\u0e01\u0e32\u0e23\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22\u0e15\u0e32\u0e21\u0e0a\u0e48\u0e27\u0e07\u0e40\u0e27\u0e25\u0e32", media: "m02",
+    q: "\u0e1f\u0e31\u0e07\u0e40\u0e2a\u0e35\u0e22\u0e07\u0e1b\u0e23\u0e30\u0e01\u0e2d\u0e1a\u0e20\u0e32\u0e1e\u0e40\u0e27\u0e25\u0e32\u0e1e\u0e31\u0e01\u0e40\u0e17\u0e35\u0e48\u0e22\u0e07 \u0e04\u0e33\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22\u0e17\u0e35\u0e48\u0e44\u0e14\u0e49\u0e22\u0e34\u0e19\u0e04\u0e37\u0e2d\u0e02\u0e49\u0e2d\u0e43\u0e14?",
+    o: ["Selamat tengah hari.", "Selamat pagi.", "Selamat petang.", "Selamat malam."],
+    exp: "\u0e0a\u0e48\u0e27\u0e07\u0e40\u0e27\u0e25\u0e32 12.00 - 13.59 \u0e19. \u0e43\u0e0a\u0e49\u0e04\u0e33\u0e27\u0e48\u0e32 Selamat tengah hari" },
+  { id: "Q03", lv: "Remember", comp: "\u0e01\u0e32\u0e23\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22\u0e15\u0e32\u0e21\u0e0a\u0e48\u0e27\u0e07\u0e40\u0e27\u0e25\u0e32", media: "m03",
+    q: "\u0e08\u0e32\u0e01\u0e20\u0e32\u0e1e\u0e41\u0e25\u0e30\u0e40\u0e2a\u0e35\u0e22\u0e07\u0e2d\u0e48\u0e32\u0e19 \u0e04\u0e33\u0e27\u0e48\u0e32 \"petang\" \u0e21\u0e35\u0e04\u0e27\u0e32\u0e21\u0e2b\u0e21\u0e32\u0e22\u0e15\u0e23\u0e07\u0e01\u0e31\u0e1a\u0e02\u0e49\u0e2d\u0e43\u0e14?",
+    o: ["\u0e15\u0e2d\u0e19\u0e1a\u0e48\u0e32\u0e22 / \u0e15\u0e2d\u0e19\u0e40\u0e22\u0e47\u0e19", "\u0e15\u0e2d\u0e19\u0e40\u0e0a\u0e49\u0e32\u0e15\u0e23\u0e39\u0e48", "\u0e15\u0e2d\u0e19\u0e40\u0e17\u0e35\u0e48\u0e22\u0e07\u0e15\u0e23\u0e07", "\u0e15\u0e2d\u0e19\u0e40\u0e17\u0e35\u0e48\u0e22\u0e07\u0e04\u0e37\u0e19"],
+    exp: "petang \u0e2b\u0e21\u0e32\u0e22\u0e16\u0e36\u0e07\u0e0a\u0e48\u0e27\u0e07\u0e1a\u0e48\u0e32\u0e22\u0e16\u0e36\u0e07\u0e40\u0e22\u0e47\u0e19 (14.00 - 18.59 \u0e19.)" },
+  { id: "Q04", lv: "Remember", comp: "\u0e01\u0e32\u0e23\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22\u0e15\u0e32\u0e21\u0e0a\u0e48\u0e27\u0e07\u0e40\u0e27\u0e25\u0e32", media: "m04",
+    q: "\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e40\u0e27\u0e25\u0e32 20.30 \u0e19. \u0e15\u0e32\u0e21\u0e20\u0e32\u0e1e\u0e41\u0e25\u0e30\u0e40\u0e2a\u0e35\u0e22\u0e07 \u0e04\u0e27\u0e23\u0e01\u0e25\u0e48\u0e32\u0e27\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e44\u0e23?",
+    o: ["Selamat malam.", "Selamat petang.", "Selamat pagi.", "Selamat tengah hari."],
+    exp: "\u0e15\u0e31\u0e49\u0e07\u0e41\u0e15\u0e48\u0e40\u0e27\u0e25\u0e32 19.00 \u0e19. \u0e40\u0e1b\u0e47\u0e19\u0e15\u0e49\u0e19\u0e44\u0e1b \u0e43\u0e0a\u0e49 Selamat malam" },
+  { id: "Q05", lv: "Remember", comp: "\u0e01\u0e32\u0e23\u0e16\u0e32\u0e21-\u0e15\u0e2d\u0e1a\u0e2a\u0e32\u0e23\u0e17\u0e38\u0e01\u0e02\u0e4c\u0e2a\u0e38\u0e02\u0e14\u0e34\u0e1a", media: "m05",
+    q: "\u0e1f\u0e31\u0e07\u0e40\u0e2a\u0e35\u0e22\u0e07\u0e04\u0e33\u0e16\u0e32\u0e21 \"Apa khabar?\" \u0e02\u0e49\u0e2d\u0e43\u0e14\u0e04\u0e37\u0e2d\u0e04\u0e27\u0e32\u0e21\u0e2b\u0e21\u0e32\u0e22\u0e17\u0e35\u0e48\u0e16\u0e39\u0e01\u0e15\u0e49\u0e2d\u0e07?",
+    o: ["\u0e2a\u0e1a\u0e32\u0e22\u0e14\u0e35\u0e44\u0e2b\u0e21?", "\u0e04\u0e38\u0e13\u0e0a\u0e37\u0e48\u0e2d\u0e2d\u0e30\u0e44\u0e23?", "\u0e04\u0e38\u0e13\u0e08\u0e30\u0e44\u0e1b\u0e44\u0e2b\u0e19?", "\u0e15\u0e2d\u0e19\u0e19\u0e35\u0e49\u0e01\u0e35\u0e48\u0e42\u0e21\u0e07\u0e41\u0e25\u0e49\u0e27?"],
+    exp: "Apa khabar? \u0e41\u0e1b\u0e25\u0e27\u0e48\u0e32 \u0e2a\u0e1a\u0e32\u0e22\u0e14\u0e35\u0e44\u0e2b\u0e21?" },
+  { id: "Q06", lv: "Remember", comp: "\u0e01\u0e32\u0e23\u0e16\u0e32\u0e21-\u0e15\u0e2d\u0e1a\u0e2a\u0e32\u0e23\u0e17\u0e38\u0e01\u0e02\u0e4c\u0e2a\u0e38\u0e02\u0e14\u0e34\u0e1a", media: "m06",
+    q: "\u0e1f\u0e31\u0e07\u0e40\u0e2a\u0e35\u0e22\u0e07\u0e15\u0e2d\u0e1a\u0e23\u0e31\u0e1a\u0e43\u0e19\u0e02\u0e49\u0e2d\u0e19\u0e35\u0e49 \u0e1b\u0e23\u0e30\u0e42\u0e22\u0e04\u0e17\u0e35\u0e48\u0e44\u0e14\u0e49\u0e22\u0e34\u0e19\u0e04\u0e37\u0e2d\u0e02\u0e49\u0e2d\u0e43\u0e14?",
+    o: ["Khabar baik, terima kasih.", "Selamat datang, terima kasih.", "Maafkan saya, terima kasih.", "Jumpa lagi, terima kasih."],
+    exp: "Khabar baik, terima kasih \u0e41\u0e1b\u0e25\u0e27\u0e48\u0e32 \u0e2a\u0e1a\u0e32\u0e22\u0e14\u0e35 \u0e02\u0e2d\u0e1a\u0e04\u0e38\u0e13" },
+  { id: "Q07", lv: "Remember", comp: "\u0e01\u0e32\u0e23\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22\u0e17\u0e32\u0e07\u0e27\u0e31\u0e12\u0e19\u0e18\u0e23\u0e23\u0e21", media: "m07",
+    q: "\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e44\u0e14\u0e49\u0e22\u0e34\u0e19\u0e04\u0e33\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22 \"Assalamualaikum\" \u0e15\u0e32\u0e21\u0e40\u0e2a\u0e35\u0e22\u0e07 \u0e04\u0e27\u0e23\u0e15\u0e2d\u0e1a\u0e23\u0e31\u0e1a\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e44\u0e23?",
+    o: ["Waalaikumussalam.", "Terima kasih.", "Sama-sama.", "Selamat jalan."],
+    exp: "\u0e04\u0e33\u0e15\u0e2d\u0e1a\u0e23\u0e31\u0e1a\u0e2a\u0e25\u0e32\u0e21\u0e17\u0e35\u0e48\u0e16\u0e39\u0e01\u0e15\u0e49\u0e2d\u0e07\u0e04\u0e37\u0e2d Waalaikumussalam" },
+  { id: "Q08", lv: "Remember", comp: "\u0e01\u0e32\u0e23\u0e15\u0e49\u0e2d\u0e19\u0e23\u0e31\u0e1a\u0e41\u0e25\u0e30\u0e01\u0e32\u0e23\u0e2d\u0e33\u0e25\u0e32", media: "m08",
+    q: "\u0e1f\u0e31\u0e07\u0e40\u0e2a\u0e35\u0e22\u0e07\u0e1b\u0e23\u0e30\u0e01\u0e2d\u0e1a\u0e20\u0e32\u0e1e\u0e40\u0e08\u0e49\u0e32\u0e1a\u0e49\u0e32\u0e19\u0e15\u0e49\u0e2d\u0e19\u0e23\u0e31\u0e1a\u0e41\u0e02\u0e01 \u0e27\u0e25\u0e35\u0e43\u0e14\u0e41\u0e1b\u0e25\u0e27\u0e48\u0e32 \"\u0e22\u0e34\u0e19\u0e14\u0e35\u0e15\u0e49\u0e2d\u0e19\u0e23\u0e31\u0e1a\"?",
+    o: ["Selamat datang", "Selamat jalan", "Selamat tinggal", "Selamat pulang"],
+    exp: "Selamat datang \u0e2b\u0e21\u0e32\u0e22\u0e16\u0e36\u0e07 \u0e22\u0e34\u0e19\u0e14\u0e35\u0e15\u0e49\u0e2d\u0e19\u0e23\u0e31\u0e1a" },
+  { id: "Q09", lv: "Remember", comp: "\u0e01\u0e32\u0e23\u0e15\u0e49\u0e2d\u0e19\u0e23\u0e31\u0e1a\u0e41\u0e25\u0e30\u0e01\u0e32\u0e23\u0e2d\u0e33\u0e25\u0e32", media: "m09",
+    q: "\u0e1f\u0e31\u0e07\u0e40\u0e2a\u0e35\u0e22\u0e07 \"Selamat jalan.\" \u0e2a\u0e33\u0e19\u0e27\u0e19\u0e19\u0e35\u0e49\u0e21\u0e35\u0e04\u0e27\u0e32\u0e21\u0e2b\u0e21\u0e32\u0e22\u0e15\u0e23\u0e07\u0e01\u0e31\u0e1a\u0e02\u0e49\u0e2d\u0e43\u0e14?",
+    o: ["\u0e40\u0e14\u0e34\u0e19\u0e17\u0e32\u0e07\u0e1b\u0e25\u0e2d\u0e14\u0e20\u0e31\u0e22", "\u0e22\u0e34\u0e19\u0e14\u0e35\u0e15\u0e49\u0e2d\u0e19\u0e23\u0e31\u0e1a", "\u0e22\u0e34\u0e19\u0e14\u0e35\u0e14\u0e49\u0e27\u0e22", "\u0e02\u0e2d\u0e2d\u0e20\u0e31\u0e22"],
+    exp: "Selamat jalan \u0e43\u0e0a\u0e49\u0e2d\u0e27\u0e22\u0e1e\u0e23\u0e43\u0e2b\u0e49\u0e1c\u0e39\u0e49\u0e17\u0e35\u0e48\u0e01\u0e33\u0e25\u0e31\u0e07\u0e08\u0e30\u0e40\u0e14\u0e34\u0e19\u0e17\u0e32\u0e07\u0e1b\u0e25\u0e2d\u0e14\u0e20\u0e31\u0e22" },
+  { id: "Q10", lv: "Remember", comp: "\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e01\u0e32\u0e23\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22", media: "m10",
+    q: "\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e14\u0e43\u0e19\u0e2b\u0e19\u0e48\u0e27\u0e22\u0e17\u0e35\u0e48 3 \u0e2b\u0e21\u0e32\u0e22\u0e16\u0e36\u0e07 \"\u0e04\u0e27\u0e32\u0e21\u0e2a\u0e38\u0e20\u0e32\u0e1e\u0e40\u0e23\u0e35\u0e22\u0e1a\u0e23\u0e49\u0e2d\u0e22\"?",
+    o: ["kesopanan", "perpisahan", "pertemuan", "keakraban"],
+    exp: "kesopanan (4 \u0e1e\u0e22\u0e32\u0e07\u0e04\u0e4c) \u0e41\u0e1b\u0e25\u0e27\u0e48\u0e32 \u0e04\u0e27\u0e32\u0e21\u0e2a\u0e38\u0e20\u0e32\u0e1e\u0e40\u0e23\u0e35\u0e22\u0e1a\u0e23\u0e49\u0e2d\u0e22" },
+  { id: "Q11", lv: "Understand", comp: "\u0e01\u0e32\u0e23\u0e15\u0e49\u0e2d\u0e19\u0e23\u0e31\u0e1a\u0e41\u0e25\u0e30\u0e01\u0e32\u0e23\u0e2d\u0e33\u0e25\u0e32", media: "m09",
+    q: "\u0e2a\u0e16\u0e32\u0e19\u0e01\u0e32\u0e23\u0e13\u0e4c: \u0e2d\u0e32\u0e25\u0e35\u0e01\u0e33\u0e25\u0e31\u0e07\u0e08\u0e30\u0e02\u0e36\u0e49\u0e19\u0e23\u0e16\u0e44\u0e1f\u0e01\u0e25\u0e31\u0e1a\u0e1a\u0e49\u0e32\u0e19 \u0e2a\u0e48\u0e27\u0e19\u0e1a\u0e32\u0e25\u0e32\u0e22\u0e37\u0e19\u0e2a\u0e48\u0e07\u0e17\u0e35\u0e48\u0e0a\u0e32\u0e19\u0e0a\u0e32\u0e25\u0e32 \u0e1a\u0e32\u0e25\u0e32\u0e04\u0e27\u0e23\u0e1e\u0e39\u0e14\u0e01\u0e31\u0e1a\u0e2d\u0e32\u0e25\u0e35\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e44\u0e23?",
+    o: ["Selamat jalan, Ali.", "Selamat tinggal, Ali.", "Selamat datang, Ali.", "Apa khabar, Ali?"],
+    exp: "\u0e1a\u0e32\u0e25\u0e32\u0e40\u0e1b\u0e47\u0e19\u0e1c\u0e39\u0e49\u0e22\u0e37\u0e19\u0e23\u0e2d\u0e2a\u0e48\u0e07 \u0e08\u0e36\u0e07\u0e15\u0e49\u0e2d\u0e07\u0e2d\u0e27\u0e22\u0e1e\u0e23\u0e1c\u0e39\u0e49\u0e40\u0e14\u0e34\u0e19\u0e17\u0e32\u0e07\u0e27\u0e48\u0e32 Selamat jalan" },
+  { id: "Q12", lv: "Understand", comp: "\u0e01\u0e32\u0e23\u0e15\u0e49\u0e2d\u0e19\u0e23\u0e31\u0e1a\u0e41\u0e25\u0e30\u0e01\u0e32\u0e23\u0e2d\u0e33\u0e25\u0e32", media: "m10",
+    q: "\u0e08\u0e32\u0e01\u0e2a\u0e16\u0e32\u0e19\u0e01\u0e32\u0e23\u0e13\u0e4c\u0e40\u0e14\u0e35\u0e22\u0e27\u0e01\u0e31\u0e19 \u0e2d\u0e32\u0e25\u0e35\u0e0b\u0e36\u0e48\u0e07\u0e2d\u0e22\u0e39\u0e48\u0e1a\u0e19\u0e23\u0e16\u0e44\u0e1f\u0e04\u0e27\u0e23\u0e15\u0e2d\u0e1a\u0e01\u0e25\u0e31\u0e1a\u0e1a\u0e32\u0e25\u0e32\u0e27\u0e48\u0e32\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e44\u0e23?",
+    o: ["Selamat tinggal, Bala.", "Selamat jalan, Bala.", "Selamat datang, Bala.", "Selamat pagi, Bala."],
+    exp: "\u0e2d\u0e32\u0e25\u0e35\u0e40\u0e1b\u0e47\u0e19\u0e1c\u0e39\u0e49\u0e40\u0e14\u0e34\u0e19\u0e17\u0e32\u0e07\u0e2d\u0e2d\u0e01\u0e44\u0e1b \u0e08\u0e36\u0e07\u0e15\u0e49\u0e2d\u0e07\u0e01\u0e25\u0e48\u0e32\u0e27\u0e25\u0e32\u0e1c\u0e39\u0e49\u0e17\u0e35\u0e48\u0e22\u0e31\u0e07\u0e2d\u0e22\u0e39\u0e48\u0e27\u0e48\u0e32 Selamat tinggal" },
+  { id: "Q13", lv: "Understand", comp: "\u0e01\u0e32\u0e23\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22\u0e17\u0e32\u0e07\u0e27\u0e31\u0e12\u0e19\u0e18\u0e23\u0e23\u0e21", media: "m01",
+    q: "\u0e19\u0e31\u0e01\u0e28\u0e36\u0e01\u0e29\u0e32\u0e1e\u0e1a\u0e2d\u0e32\u0e08\u0e32\u0e23\u0e22\u0e4c\u0e43\u0e19\u0e15\u0e2d\u0e19\u0e40\u0e0a\u0e49\u0e32 \u0e1b\u0e23\u0e30\u0e42\u0e22\u0e04\u0e43\u0e14\u0e2a\u0e38\u0e20\u0e32\u0e1e\u0e41\u0e25\u0e30\u0e40\u0e2b\u0e21\u0e32\u0e30\u0e2a\u0e21\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14?",
+    o: ["Selamat pagi, cikgu. Apa khabar?", "Hai, cikgu! Apa khabar awak?", "Selamat malam, cikgu.", "Hai kamu, sihat?"],
+    exp: "\u0e01\u0e32\u0e23\u0e17\u0e31\u0e01\u0e2d\u0e32\u0e08\u0e32\u0e23\u0e22\u0e4c\u0e04\u0e27\u0e23\u0e43\u0e0a\u0e49 Selamat pagi, cikgu \u0e41\u0e25\u0e30\u0e2b\u0e25\u0e35\u0e01\u0e40\u0e25\u0e35\u0e48\u0e22\u0e07 Hai \u0e2b\u0e23\u0e37\u0e2d awak" },
+  { id: "Q14", lv: "Understand", comp: "\u0e01\u0e32\u0e23\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22\u0e15\u0e32\u0e21\u0e0a\u0e48\u0e27\u0e07\u0e40\u0e27\u0e25\u0e32", media: "m03",
+    q: "\u0e40\u0e2b\u0e15\u0e38\u0e43\u0e14\u0e40\u0e27\u0e25\u0e32 17.30 \u0e19. \u0e08\u0e36\u0e07\u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e04\u0e27\u0e23\u0e43\u0e0a\u0e49 Selamat malam?",
+    o: ["\u0e40\u0e1e\u0e23\u0e32\u0e30\u0e22\u0e31\u0e07\u0e2d\u0e22\u0e39\u0e48\u0e43\u0e19\u0e0a\u0e48\u0e27\u0e07 petang (14.00-18.59 \u0e19.)", "\u0e40\u0e1e\u0e23\u0e32\u0e30 Selamat malam \u0e43\u0e0a\u0e49\u0e40\u0e09\u0e1e\u0e32\u0e30\u0e15\u0e2d\u0e19\u0e40\u0e17\u0e35\u0e48\u0e22\u0e07\u0e04\u0e37\u0e19", "\u0e40\u0e1e\u0e23\u0e32\u0e30\u0e15\u0e49\u0e2d\u0e07\u0e43\u0e0a\u0e49 Selamat tengah hari \u0e41\u0e17\u0e19", "\u0e40\u0e1e\u0e23\u0e32\u0e30\u0e40\u0e1b\u0e47\u0e19\u0e04\u0e33\u0e17\u0e35\u0e48\u0e43\u0e0a\u0e49\u0e1a\u0e2d\u0e01\u0e25\u0e32\u0e40\u0e17\u0e48\u0e32\u0e19\u0e31\u0e49\u0e19"],
+    exp: "\u0e43\u0e19\u0e20\u0e32\u0e29\u0e32\u0e21\u0e25\u0e32\u0e22\u0e39 14.00-18.59 \u0e19. \u0e08\u0e31\u0e14\u0e40\u0e1b\u0e47\u0e19\u0e0a\u0e48\u0e27\u0e07 petang \u0e2a\u0e48\u0e27\u0e19 malam \u0e40\u0e23\u0e34\u0e48\u0e21 19.00 \u0e19." },
+  { id: "Q15", lv: "Understand", comp: "\u0e01\u0e32\u0e23\u0e16\u0e32\u0e21-\u0e15\u0e2d\u0e1a\u0e2a\u0e32\u0e23\u0e17\u0e38\u0e01\u0e02\u0e4c\u0e2a\u0e38\u0e02\u0e14\u0e34\u0e1a", media: "m06",
+    q: "\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e19\u0e15\u0e2d\u0e1a\u0e27\u0e48\u0e32 \"Khabar baik, terima kasih.\" \u0e41\u0e25\u0e49\u0e27\u0e16\u0e32\u0e21\u0e01\u0e25\u0e31\u0e1a\u0e27\u0e48\u0e32 \"Bagaimana dengan awak?\" \u0e16\u0e49\u0e32\u0e40\u0e23\u0e32\u0e2a\u0e1a\u0e32\u0e22\u0e14\u0e35\u0e40\u0e0a\u0e48\u0e19\u0e01\u0e31\u0e19\u0e04\u0e27\u0e23\u0e15\u0e2d\u0e1a\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e44\u0e23?",
+    o: ["Saya pun sihat.", "Selamat jalan.", "Lama tidak jumpa.", "Selamat datang."],
+    exp: "Saya pun sihat \u0e41\u0e1b\u0e25\u0e27\u0e48\u0e32 \u0e09\u0e31\u0e19\u0e01\u0e47\u0e2a\u0e1a\u0e32\u0e22\u0e14\u0e35\u0e40\u0e0a\u0e48\u0e19\u0e01\u0e31\u0e19" },
+  { id: "Q16", lv: "Understand", comp: "\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e01\u0e32\u0e23\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22", media: "m05",
+    q: "\u0e04\u0e39\u0e48\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e43\u0e14\u0e21\u0e35\u0e04\u0e27\u0e32\u0e21\u0e2b\u0e21\u0e32\u0e22\u0e15\u0e23\u0e07\u0e01\u0e31\u0e19\u0e02\u0e49\u0e32\u0e21\u0e01\u0e31\u0e19?",
+    o: ["pertemuan - perpisahan", "bertemu - berjumpa", "sapaan - teguran", "silakan - jemputlah"],
+    exp: "pertemuan (\u0e01\u0e32\u0e23\u0e1e\u0e1a\u0e1b\u0e30) \u0e15\u0e23\u0e07\u0e02\u0e49\u0e32\u0e21\u0e01\u0e31\u0e1a perpisahan (\u0e01\u0e32\u0e23\u0e08\u0e32\u0e01\u0e25\u0e32)" },
+  { id: "Q17", lv: "Understand", comp: "\u0e01\u0e32\u0e23\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22\u0e17\u0e32\u0e07\u0e27\u0e31\u0e12\u0e19\u0e18\u0e23\u0e23\u0e21", media: "m08",
+    q: "\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e40\u0e0a\u0e34\u0e0d\u0e41\u0e02\u0e01\u0e40\u0e02\u0e49\u0e32\u0e21\u0e32\u0e43\u0e19\u0e1a\u0e49\u0e32\u0e19\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e2a\u0e38\u0e20\u0e32\u0e1e \u0e04\u0e27\u0e23\u0e43\u0e0a\u0e49\u0e04\u0e33\u0e43\u0e14\u0e04\u0e39\u0e48\u0e01\u0e31\u0e1a Selamat datang?",
+    o: ["Silakan masuk.", "Selamat jalan.", "Maafkan saya.", "Selamat tidur."],
+    exp: "Selamat datang. Silakan masuk. \u0e41\u0e1b\u0e25\u0e27\u0e48\u0e32 \u0e22\u0e34\u0e19\u0e14\u0e35\u0e15\u0e49\u0e2d\u0e19\u0e23\u0e31\u0e1a \u0e40\u0e0a\u0e34\u0e0d\u0e40\u0e02\u0e49\u0e32\u0e21\u0e32\u0e04\u0e23\u0e31\u0e1a/\u0e04\u0e48\u0e30" },
+  { id: "Q18", lv: "Understand", comp: "\u0e01\u0e32\u0e23\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22\u0e17\u0e32\u0e07\u0e27\u0e31\u0e12\u0e19\u0e18\u0e23\u0e23\u0e21", media: "m07",
+    q: "\u0e02\u0e49\u0e2d\u0e43\u0e14\u0e01\u0e25\u0e48\u0e32\u0e27\u0e16\u0e39\u0e01\u0e15\u0e49\u0e2d\u0e07\u0e40\u0e01\u0e35\u0e48\u0e22\u0e27\u0e01\u0e31\u0e1a\u0e01\u0e32\u0e23\u0e43\u0e0a\u0e49 \"Assalamualaikum\"?",
+    o: ["\u0e43\u0e0a\u0e49\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22\u0e44\u0e14\u0e49\u0e17\u0e38\u0e01\u0e0a\u0e48\u0e27\u0e07\u0e40\u0e27\u0e25\u0e32\u0e43\u0e19\u0e2a\u0e31\u0e07\u0e04\u0e21\u0e21\u0e38\u0e2a\u0e25\u0e34\u0e21", "\u0e43\u0e0a\u0e49\u0e44\u0e14\u0e49\u0e40\u0e09\u0e1e\u0e32\u0e30\u0e0a\u0e48\u0e27\u0e07\u0e40\u0e0a\u0e49\u0e32\u0e40\u0e17\u0e48\u0e32\u0e19\u0e31\u0e49\u0e19", "\u0e43\u0e0a\u0e49\u0e40\u0e21\u0e37\u0e48\u0e2d\u0e15\u0e49\u0e2d\u0e07\u0e01\u0e32\u0e23\u0e02\u0e2d\u0e42\u0e17\u0e29\u0e40\u0e17\u0e48\u0e32\u0e19\u0e31\u0e49\u0e19", "\u0e15\u0e49\u0e2d\u0e07\u0e15\u0e2d\u0e1a\u0e23\u0e31\u0e1a\u0e14\u0e49\u0e27\u0e22 Selamat pagi \u0e40\u0e2a\u0e21\u0e2d"],
+    exp: "Assalamualaikum \u0e40\u0e1b\u0e47\u0e19\u0e04\u0e33\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22\u0e2d\u0e31\u0e19\u0e40\u0e1b\u0e47\u0e19\u0e2a\u0e34\u0e23\u0e34\u0e21\u0e07\u0e04\u0e25\u0e17\u0e35\u0e48\u0e43\u0e0a\u0e49\u0e44\u0e14\u0e49\u0e17\u0e38\u0e01\u0e40\u0e27\u0e25\u0e32" },
+  { id: "Q19", lv: "Understand", comp: "\u0e04\u0e25\u0e31\u0e07\u0e04\u0e33\u0e28\u0e31\u0e1e\u0e17\u0e4c\u0e01\u0e32\u0e23\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22", media: "m02",
+    q: "\u0e04\u0e33\u0e27\u0e48\u0e32 \"Saudara\" \u0e41\u0e25\u0e30 \"Saudari\" \u0e43\u0e19\u0e01\u0e32\u0e23\u0e01\u0e25\u0e48\u0e32\u0e27\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e40\u0e1b\u0e47\u0e19\u0e17\u0e32\u0e07\u0e01\u0e32\u0e23\u0e41\u0e15\u0e01\u0e15\u0e48\u0e32\u0e07\u0e01\u0e31\u0e19\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e44\u0e23?",
+    o: ["Saudara \u0e43\u0e0a\u0e49\u0e01\u0e31\u0e1a\u0e1c\u0e39\u0e49\u0e0a\u0e32\u0e22 \u0e2a\u0e48\u0e27\u0e19 Saudari \u0e43\u0e0a\u0e49\u0e01\u0e31\u0e1a\u0e1c\u0e39\u0e49\u0e2b\u0e0d\u0e34\u0e07", "Saudara \u0e43\u0e0a\u0e49\u0e01\u0e31\u0e1a\u0e40\u0e14\u0e47\u0e01 \u0e2a\u0e48\u0e27\u0e19 Saudari \u0e43\u0e0a\u0e49\u0e01\u0e31\u0e1a\u0e1c\u0e39\u0e49\u0e2a\u0e39\u0e07\u0e2d\u0e32\u0e22\u0e38", "Saudara \u0e43\u0e0a\u0e49\u0e15\u0e2d\u0e19\u0e40\u0e0a\u0e49\u0e32 \u0e2a\u0e48\u0e27\u0e19 Saudari \u0e43\u0e0a\u0e49\u0e15\u0e2d\u0e19\u0e04\u0e48\u0e33", "\u0e17\u0e31\u0e49\u0e07\u0e2a\u0e2d\u0e07\u0e04\u0e33\u0e41\u0e1b\u0e25\u0e27\u0e48\u0e32 \u0e22\u0e34\u0e19\u0e14\u0e35\u0e15\u0e49\u0e2d\u0e19\u0e23\u0e31\u0e1a \u0e40\u0e2b\u0e21\u0e37\u0e2d\u0e19\u0e01\u0e31\u0e19"],
+    exp: "Saudara = \u0e04\u0e38\u0e13 (\u0e1c\u0e39\u0e49\u0e0a\u0e32\u0e22) \u0e41\u0e25\u0e30 Saudari = \u0e04\u0e38\u0e13 (\u0e1c\u0e39\u0e49\u0e2b\u0e0d\u0e34\u0e07) \u0e40\u0e1b\u0e47\u0e19\u0e2a\u0e23\u0e23\u0e1e\u0e19\u0e32\u0e21\u0e1a\u0e38\u0e23\u0e38\u0e29\u0e17\u0e35\u0e48 2 \u0e17\u0e35\u0e48\u0e2a\u0e38\u0e20\u0e32\u0e1e" },
+  { id: "Q20", lv: "Understand", comp: "\u0e01\u0e32\u0e23\u0e15\u0e49\u0e2d\u0e19\u0e23\u0e31\u0e1a\u0e41\u0e25\u0e30\u0e01\u0e32\u0e23\u0e2d\u0e33\u0e25\u0e32", media: "m05",
+    q: "\u0e2b\u0e32\u0e01\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e1e\u0e1a\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e19\u0e21\u0e32\u0e40\u0e1b\u0e47\u0e19\u0e40\u0e27\u0e25\u0e32\u0e19\u0e32\u0e19 \u0e2a\u0e33\u0e19\u0e27\u0e19\u0e43\u0e14\u0e43\u0e19\u0e1a\u0e17\u0e2a\u0e19\u0e17\u0e19\u0e32\u0e17\u0e35\u0e48\u0e43\u0e0a\u0e49\u0e17\u0e31\u0e01\u0e17\u0e32\u0e22\u0e44\u0e14\u0e49\u0e15\u0e23\u0e07\u0e04\u0e27\u0e32\u0e21\u0e2b\u0e21\u0e32\u0e22\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14?",
+    o: ["Lama kita tidak berjumpa.", "Selamat tinggal selamanya.", "Silakan pulang sekarang.", "Maafkan kesalahan saya."],
+    exp: "Lama kita tidak berjumpa \u0e41\u0e1b\u0e25\u0e27\u0e48\u0e32 \u0e40\u0e23\u0e32\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e1e\u0e1a\u0e01\u0e31\u0e19\u0e19\u0e32\u0e19\u0e40\u0e25\u0e22\u0e19\u0e30" }
+];
+
+var u3CurPage = 0;
+var u3Lstart = Date.now();
+var u3BgmOn = false;
+
+function u3ToggleBgm() {
+  var a = document.getElementById("u3BgmAudio");
+  var b = document.getElementById("u3BgmBtn");
+  if (!u3BgmOn) {
+    a.volume = parseFloat(document.getElementById("u3BgmVol").value);
+    a.play();
+    b.innerHTML = "\u23f9 \u0e1b\u0e34\u0e14\u0e40\u0e1e\u0e25\u0e07";
+    b.classList.add("on");
+    u3BgmOn = true;
+  } else {
+    a.pause();
+    b.innerHTML = "\u25b6 \u0e40\u0e1e\u0e25\u0e07\u0e04\u0e25\u0e2d";
+    b.classList.remove("on");
+    u3BgmOn = false;
+  }
+}
+
+function u3SetBgmVol(v) {
+  document.getElementById("u3BgmAudio").volume = parseFloat(v);
+}
+
+function u3SetMode(m) {
+  u3Stop();
+  var lv = document.getElementById("u3LearnView");
+  var qv = document.getElementById("u3QuizView");
+  var tl = document.getElementById("u3TabLearn");
+  var tq = document.getElementById("u3TabQuiz");
+  if (m === "learn") {
+    lv.style.display = "block";
+    qv.style.display = "none";
+    tl.classList.add("active");
+    tq.classList.remove("active");
+  } else {
+    lv.style.display = "none";
+    qv.style.display = "block";
+    tl.classList.remove("active");
+    tq.classList.add("active");
+  }
+}
+
+function u3RenderPage() {
+  u3Stop();
+  var p = U3_PAGES[u3CurPage];
+  var tot = U3_PAGES.length;
+  var pct = (((u3CurPage + 1) / tot) * 100).toFixed(0);
+  document.getElementById("u3Pind").innerText = "\u0e2b\u0e19\u0e49\u0e32\u0e17\u0e35\u0e48 " + (u3CurPage + 1) + " / " + tot;
+  document.getElementById("u3Pfill").style.width = pct + "%";
+  document.getElementById("u3Pcard").innerHTML =
+    '<div class="u3-bdg">' + p.bdg + '</div><h2 class="u3-pttl">' + p.ttl + '</h2>' + p.body;
+  document.getElementById("u3Prev").disabled = (u3CurPage === 0);
+  document.getElementById("u3Next").disabled = (u3CurPage === tot - 1);
+  document.getElementById("u3Psel").value = String(u3CurPage);
+}
+
+function u3GoPage(d) {
+  var n = u3CurPage + d;
+  if (n >= 0 && n < U3_PAGES.length) {
+    u3CurPage = n;
+    u3RenderPage();
+  }
+}
+
+function u3JumpPage(v) {
+  u3CurPage = parseInt(v, 10);
+  u3RenderPage();
+}
+
+var u3Qlist = [];
+var u3Qidx = 0;
+var u3Ans = {};
+var u3Qstart = 0;
+var u3Qtimer = null;
+var u3Qsec = 0;
+
+function u3Shuffle(arr) {
+  var a = arr.slice();
+  for (var i = a.length - 1; i > 0; i--) {
+    var j = Math.floor(Math.random() * (i + 1));
+    var t = a[i]; a[i] = a[j]; a[j] = t;
+  }
+  return a;
+}
+
+function u3StartQuiz() {
+  var sid = document.getElementById("u3Sid").value.trim();
+  var sname = document.getElementById("u3Sname").value.trim();
+  if (!sid || !sname) {
+    alert("\u0e01\u0e23\u0e38\u0e13\u0e32\u0e01\u0e23\u0e2d\u0e01\u0e23\u0e2b\u0e31\u0e2a\u0e19\u0e31\u0e01\u0e28\u0e36\u0e01\u0e29\u0e32\u0e41\u0e25\u0e30\u0e0a\u0e37\u0e48\u0e2d-\u0e19\u0e32\u0e21\u0e2a\u0e01\u0e38\u0e25\u0e01\u0e48\u0e2d\u0e19\u0e40\u0e23\u0e34\u0e48\u0e21\u0e17\u0e33\u0e41\u0e1a\u0e1a\u0e17\u0e14\u0e2a\u0e2d\u0e1a\u0e04\u0e23\u0e31\u0e1a");
+    return;
+  }
+  document.getElementById("u3Sid").disabled = true;
+  document.getElementById("u3Sname").disabled = true;
+  document.getElementById("u3Ttype").disabled = true;
+
+  u3Qlist = U3_Q.map(function(item) {
+    var correct = item.o[0];
+    return {
+      id: item.id, lv: item.lv, comp: item.comp, media: item.media,
+      q: item.q, correct: correct, opts: u3Shuffle(item.o), exp: item.exp
+    };
+  });
+  u3Qidx = 0;
+  u3Ans = {};
+  u3Qsec = 0;
+  u3Qstart = Date.now();
+  clearInterval(u3Qtimer);
+  u3Qtimer = setInterval(function() {
+    u3Qsec = Math.floor((Date.now() - u3Qstart) / 1000);
+    var m = String(Math.floor(u3Qsec / 60)).padStart(2, "0");
+    var s = String(u3Qsec % 60).padStart(2, "0");
+    document.getElementById("u3Qtime").innerText = "\u23f1 " + m + ":" + s;
+  }, 1000);
+
+  document.getElementById("u3QuizIntro").style.display = "none";
+  document.getElementById("u3QuizDash").style.display = "none";
+  document.getElementById("u3QuizRun").style.display = "block";
+  u3RenderQ();
+}
+
+function u3RunClip(mid) {
+  var m = U3_MEDIA[mid];
+  if (m && m.audio) { u3Speak(m.audio); }
+}
+
+function u3RenderQ() {
+  u3Stop();
+  var q = u3Qlist[u3Qidx];
+  var tot = u3Qlist.length;
+  var ttype = document.getElementById("u3Ttype").value;
+  var med = U3_MEDIA[q.media];
+
+  var correctSoFar = 0;
+  var answeredSoFar = 0;
+  for (var k in u3Ans) {
+    answeredSoFar++;
+    if (u3Ans[k] === u3Qlist[k].correct) { correctSoFar++; }
+  }
+  var adaptText = "\u0e23\u0e30\u0e14\u0e31\u0e1a: \u0e21\u0e32\u0e15\u0e23\u0e10\u0e32\u0e19";
+  if (answeredSoFar >= 3) {
+    var rate = correctSoFar / answeredSoFar;
+    adaptText = rate >= 0.8 ? "\u0e23\u0e30\u0e14\u0e31\u0e1a: \u0e17\u0e49\u0e32\u0e17\u0e32\u0e22 (Mini-Adaptive)" : (rate < 0.5 ? "\u0e23\u0e30\u0e14\u0e31\u0e1a: \u0e40\u0e2a\u0e23\u0e34\u0e21\u0e41\u0e23\u0e07 (Mini-Adaptive)" : "\u0e23\u0e30\u0e14\u0e31\u0e1a: \u0e21\u0e32\u0e15\u0e23\u0e10\u0e32\u0e19");
+  }
+
+  document.getElementById("u3Qind").innerText = "\u0e02\u0e49\u0e2d\u0e17\u0e35\u0e48 " + (u3Qidx + 1) + " / " + tot;
+  document.getElementById("u3AdaptBadge").innerText = adaptText;
+  document.getElementById("u3Qfill").style.width = (((u3Qidx + 1) / tot) * 100).toFixed(0) + "%";
+
+  var html = '<div class="u3-bdg">' + q.id + ' · Bloom: ' + q.lv + ' · ' + q.comp + '</div>' +
+    '<div class="u3-av-card"><div class="u3-av-icon">' + med.icon + '</div>' +
+    '<div style="font-size:13.5px; font-weight:700; margin-bottom:8px;">' + med.label + '</div>' +
+    '<button type="button" class="u3-sbtn" onclick="u3RunClip(\'' + q.media + '\')">\ud83d\udd0a \u0e01\u0e14\u0e1f\u0e31\u0e07\u0e40\u0e2a\u0e35\u0e22\u0e07\u0e1b\u0e23\u0e30\u0e01\u0e2d\u0e1a\u0e04\u0e33\u0e16\u0e32\u0e21</button></div>' +
+    '<h3 style="margin:0 0 12px 0; font-size:16.5px;">' + (u3Qidx + 1) + '. ' + q.q + '</h3>';
+
+  var chosen = u3Ans[u3Qidx];
+  for (var i = 0; i < q.opts.length; i++) {
+    var opt = q.opts[i];
+    var cls = "u3-opt";
+    if (chosen !== undefined) {
+      if (ttype === "Pre-test") {
+        if (chosen === opt) { cls += " sel"; }
+      } else {
+        if (opt === q.correct) { cls += " ok"; }
+        else if (chosen === opt) { cls += " no"; }
+      }
+    }
+    var safeOpt = opt.replace(/'/g, "\\'");
+    html += '<button type="button" class="' + cls + '" onclick="u3PickOpt(\'' + safeOpt + '\')">' + String.fromCharCode(65 + i) + '. ' + opt + '</button>';
+  }
+
+  if (chosen !== undefined && ttype !== "Pre-test") {
+    var isOk = (chosen === q.correct);
+    html += '<div class="u3-fb" style="background:' + (isOk ? "#d1fae5" : "#fee2e2") + '; color:' + (isOk ? "#065f46" : "#991b1b") + ';">' +
+      '<strong>' + (isOk ? "\u2705 \u0e16\u0e39\u0e01\u0e15\u0e49\u0e2d\u0e07!" : "\u274c \u0e22\u0e31\u0e07\u0e44\u0e21\u0e48\u0e16\u0e39\u0e01\u0e15\u0e49\u0e2d\u0e07") + '</strong> ' + q.exp + '</div>';
+  }
+
+  document.getElementById("u3Qcard").innerHTML = html;
+  document.getElementById("u3Qprev").disabled = (u3Qidx === 0);
+  document.getElementById("u3Qnext").style.display = (u3Qidx < tot - 1) ? "inline-block" : "none";
+  document.getElementById("u3Qsub").style.display = (u3Qidx === tot - 1) ? "inline-block" : "none";
+}
+
+function u3PickOpt(val) {
+  var ttype = document.getElementById("u3Ttype").value;
+  if (ttype !== "Pre-test" && u3Ans[u3Qidx] !== undefined) { return; }
+  u3Ans[u3Qidx] = val;
+  u3RenderQ();
+}
+
+function u3NavQ(d) {
+  var n = u3Qidx + d;
+  if (n >= 0 && n < u3Qlist.length) {
+    u3Qidx = n;
+    u3RenderQ();
+  }
+}
+
+function u3GetAttempt(sid, ttype) {
+  var key = "u3_quiz_" + sid + "_" + ttype;
+  var n = 1;
+  try {
+    n = parseInt(localStorage.getItem(key) || "0", 10) + 1;
+    localStorage.setItem(key, String(n));
+  } catch (e) {}
+  return n;
+}
+
+function u3SubmitQuiz() {
+  var tot = u3Qlist.length;
+  var answered = Object.keys(u3Ans).length;
+  if (answered < tot) {
+    alert("\u0e04\u0e38\u0e13\u0e17\u0e33\u0e44\u0e1b\u0e41\u0e25\u0e49\u0e27 " + answered + " \u0e08\u0e32\u0e01 " + tot + " \u0e02\u0e49\u0e2d \u0e01\u0e23\u0e38\u0e13\u0e32\u0e15\u0e2d\u0e1a\u0e43\u0e2b\u0e49\u0e04\u0e23\u0e1a\u0e17\u0e38\u0e01\u0e02\u0e49\u0e2d\u0e01\u0e48\u0e2d\u0e19\u0e2a\u0e48\u0e07\u0e04\u0e23\u0e31\u0e1a");
+    return;
+  }
+  clearInterval(u3Qtimer);
+  var sec = u3Qsec > 0 ? u3Qsec : 1;
+  var score = 0;
+  var wrongArr = [];
+  var compStats = {};
+
+  for (var i = 0; i < tot; i++) {
+    var q = u3Qlist[i];
+    if (!compStats[q.comp]) { compStats[q.comp] = { ok: 0, all: 0 }; }
+    compStats[q.comp].all++;
+    if (u3Ans[i] === q.correct) {
+      score++;
+      compStats[q.comp].ok++;
+    } else {
+      wrongArr.push(q.id + " " + q.comp);
+    }
+  }
+
+  var sid = document.getElementById("u3Sid").value.trim();
+  var sname = document.getElementById("u3Sname").value.trim();
+  var ttype = document.getElementById("u3Ttype").value;
+  var attempt = u3GetAttempt(sid, ttype);
+  var dev = /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? "Mobile" : "Desktop";
+  var pct = ((score / tot) * 100).toFixed(1);
+
+  document.getElementById("u3QuizRun").style.display = "none";
+  document.getElementById("u3QuizDash").style.display = "block";
+  document.getElementById("u3Dscore").innerText = score + " / " + tot;
+  document.getElementById("u3Dpct").innerText = "\u0e23\u0e49\u0e2d\u0e22\u0e25\u0e30 " + pct + "%";
+  document.getElementById("u3Dtime").innerText = sec + " \u0e27\u0e34";
+  document.getElementById("u3Ddev").innerText = "\u0e2d\u0e38\u0e1b\u0e01\u0e23\u0e13\u0e4c: " + dev;
+  document.getElementById("u3Datt").innerText = String(attempt);
+  document.getElementById("u3Dmode").innerText = ttype;
+
+  var compHtml = "";
+  for (var c in compStats) {
+    var r = compStats[c].ok / compStats[c].all;
+    var tag = r >= 0.75
+      ? '<span style="color:#059669; font-weight:700;">[\u0e08\u0e38\u0e14\u0e41\u0e02\u0e47\u0e07]</span>'
+      : '<span style="color:#dc2626; font-weight:700;">[\u0e04\u0e27\u0e23\u0e17\u0e1a\u0e17\u0e27\u0e19]</span>';
+    compHtml += "<li>" + c + ": " + compStats[c].ok + "/" + compStats[c].all + " " + tag + "</li>";
+  }
+  document.getElementById("u3Dcomp").innerHTML = compHtml;
+
+  var revHtml = "";
+  if (ttype !== "Pre-test") {
+    revHtml = '<h3 style="margin:14px 0 8px 0;">\u0e40\u0e09\u0e25\u0e22\u0e41\u0e25\u0e30\u0e04\u0e33\u0e2d\u0e18\u0e34\u0e1a\u0e32\u0e22\u0e23\u0e32\u0e22\u0e02\u0e49\u0e2d</h3>';
+    for (var j = 0; j < tot; j++) {
+      var item = u3Qlist[j];
+      var ok = (u3Ans[j] === item.correct);
+      revHtml += '<div class="u3-box" style="border-left-color:' + (ok ? "#059669" : "#dc2626") + ';">' +
+        '<strong>' + item.id + ':</strong> ' + item.q + '<br/>' +
+        '\u0e04\u0e33\u0e15\u0e2d\u0e1a\u0e02\u0e2d\u0e07\u0e04\u0e38\u0e13: ' + u3Ans[j] + ' | \u0e40\u0e09\u0e25\u0e22: <strong>' + item.correct + '</strong><br/>' +
+        '<em>' + item.exp + '</em></div>';
+    }
+  } else {
+    revHtml = '<div class="u3-box">\u0e42\u0e2b\u0e21\u0e14 Pre-test \u0e08\u0e30\u0e44\u0e21\u0e48\u0e41\u0e2a\u0e14\u0e07\u0e40\u0e09\u0e25\u0e22\u0e23\u0e32\u0e22\u0e02\u0e49\u0e2d \u0e01\u0e23\u0e38\u0e13\u0e32\u0e28\u0e36\u0e01\u0e29\u0e32\u0e1a\u0e17\u0e40\u0e23\u0e35\u0e22\u0e19\u0e41\u0e25\u0e49\u0e27\u0e17\u0e33 Post-test \u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e27\u0e31\u0e14\u0e1c\u0e25\u0e01\u0e32\u0e23\u0e40\u0e23\u0e35\u0e22\u0e19\u0e23\u0e39\u0e49\u0e04\u0e23\u0e31\u0e1a</div>';
+  }
+  document.getElementById("u3Dreview").innerHTML = revHtml;
+
+  var syncEl = document.getElementById("u3Dsync");
+  syncEl.innerText = "\u23f3 \u0e01\u0e33\u0e25\u0e31\u0e07\u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e04\u0e30\u0e41\u0e19\u0e19\u0e25\u0e07\u0e10\u0e32\u0e19\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25 Google Sheets...";
+
+  fetch(U3_SCRIPT_URL, {
+    method: "POST",
+    mode: "no-cors",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      studentId: sid,
+      fullName: sname,
+      lesson: U3_LESSON,
+      testType: ttype,
+      score: score,
+      total: tot,
+      timeSpentSec: sec,
+      attempt: attempt,
+      wrongItems: wrongArr.length > 0 ? wrongArr.join(", ") : "None",
+      device: dev
+    })
+  }).then(function() {
+    syncEl.innerText = "\u2705 \u0e1a\u0e31\u0e19\u0e17\u0e36\u0e01\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e25\u0e07\u0e10\u0e32\u0e19\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e40\u0e23\u0e35\u0e22\u0e1a\u0e23\u0e49\u0e2d\u0e22\u0e41\u0e25\u0e49\u0e27 (" + ttype + " | \u0e04\u0e23\u0e31\u0e49\u0e07\u0e17\u0e35\u0e48 " + attempt + ")";
+  }).catch(function() {
+    syncEl.style.color = "#dc2626";
+    syncEl.innerText = "\u274c \u0e44\u0e21\u0e48\u0e2a\u0e32\u0e21\u0e32\u0e23\u0e16\u0e40\u0e0a\u0e37\u0e48\u0e2d\u0e21\u0e15\u0e48\u0e2d\u0e10\u0e32\u0e19\u0e02\u0e49\u0e2d\u0e21\u0e39\u0e25\u0e44\u0e14\u0e49 \u0e01\u0e23\u0e38\u0e13\u0e32\u0e15\u0e23\u0e27\u0e08\u0e2a\u0e2d\u0e1a\u0e2d\u0e34\u0e19\u0e40\u0e17\u0e2d\u0e23\u0e4c\u0e40\u0e19\u0e47\u0e15";
+  });
+}
+
+function u3ResetQuiz() {
+  document.getElementById("u3Sid").disabled = false;
+  document.getElementById("u3Sname").disabled = false;
+  document.getElementById("u3Ttype").disabled = false;
+  document.getElementById("u3QuizDash").style.display = "none";
+  document.getElementById("u3QuizIntro").style.display = "block";
+}
+
+(function u3Boot() {
+  var sel = document.getElementById("u3Psel");
+  for (var i = 0; i < U3_PAGES.length; i++) {
+    var o = document.createElement("option");
+    o.value = String(i);
+    o.text = U3_PAGES[i].ttl;
+    sel.appendChild(o);
+  }
+  u3RenderPage();
+  setInterval(function() {
+    var s = Math.floor((Date.now() - u3Lstart) / 1000);
+    var mm = String(Math.floor(s / 60)).padStart(2, "0");
+    var ss = String(s % 60).padStart(2, "0");
+    document.getElementById("u3Ltime").innerText = "\u23f1 \u0e40\u0e27\u0e25\u0e32\u0e40\u0e23\u0e35\u0e22\u0e19: " + mm + ":" + ss;
+  }, 1000);
+})();
+/*]]>*/</script>
+</div>
